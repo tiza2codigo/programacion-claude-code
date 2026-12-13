@@ -82,6 +82,60 @@ jobs:
           path: tablero/web/test-results/
           retention-days: 7
 
+  audit-api:
+    name: API (auditoría de dependencias)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tablero/api
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+      # Audita exactamente lo fijado en uv.lock (incluido el grupo dev), con hashes.
+      # pip-audit sale con código 1 si hay alguna vulnerabilidad conocida;
+      # --strict hace que también falle si algún paquete no se puede auditar.
+      - name: Exportar dependencias de uv.lock
+        run: uv export --locked --format requirements-txt --no-emit-project -o "$RUNNER_TEMP/requirements.txt"
+      - name: pip-audit
+        run: >-
+          uvx pip-audit@2.10.1
+          -r "$RUNNER_TEMP/requirements.txt"
+          --require-hashes --disable-pip --strict
+          --progress-spinner off
+
+  audit-web:
+    name: Web (auditoría de dependencias)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tablero/web
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      # npm audit solo necesita package-lock.json, no hace falta npm ci.
+      # Con --audit-level=low falla ante cualquier vulnerabilidad (también en devDependencies).
+      - name: npm audit
+        run: npm audit --audit-level=low
+
+  secretos:
+    name: Secretos en el historial (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # Historial completo: gitleaks revisa todos los commits, no solo el último
+          fetch-depth: 0
+          persist-credentials: false
+      # Imagen oficial con versión fijada. gitleaks sale con código 1 si encuentra
+      # algún secreto; --redact evita que el valor aparezca en el log.
+      - name: gitleaks
+        run: >-
+          docker run --rm -v "$GITHUB_WORKSPACE":/repo
+          ghcr.io/gitleaks/gitleaks:v8.30.1
+          git --redact --verbose --no-banner /repo
+
   docker:
     name: Imagen Docker (${{ matrix.app }})
     runs-on: ubuntu-latest
