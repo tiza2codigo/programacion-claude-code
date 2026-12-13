@@ -16,6 +16,10 @@ module.exports = {
   setupFiles: ['<rootDir>/src/test/web-globals.ts'],
   setupFilesAfterEnv: ['<rootDir>/src/test/setup.ts'],
   testMatch: ['<rootDir>/src/**/*.test.{ts,tsx}'],
+  // `renderRouter` carga las rutas dentro del primer test de cada fichero. Sin la caché de Jest
+  // (siempre en la CI) transformar React Native y Expo Router pasa de los 5 s por defecto, ese
+  // test falla y arrastra a los demás.
+  testTimeout: 30000,
   moduleNameMapper: {
     ...Object.fromEntries(singletons.map((name) => [`^${escape(name)}$`, require.resolve(name)])),
     '^msw$': msw,

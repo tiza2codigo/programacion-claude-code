@@ -125,6 +125,7 @@
   "fridge.suggestions.none": "No catalog ingredient contains “{text}”",
   "fridge.search": "Find recipes",
   "fridge.intro.camera": "Take a photo of your fridge and I'll tell you which catalog ingredients I can see.",
+  "fridge.intro.noVision": "This version of the website doesn't analyse photos, because the vision model only runs on the home server. Type in the ingredients you have.",
   "fridge.camera": "Take a photo",
   "fridge.gallery": "Choose from gallery",
   "fridge.permission.camera": "The app is not allowed to use the camera. You can choose a photo from the gallery or type the ingredients by hand.",

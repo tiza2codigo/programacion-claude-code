@@ -136,10 +136,14 @@ IPV4 = re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}\b")
 EMAIL = re.compile(r"\b[\w.+-]+@([\w-]+\.[\w.-]+)\b")
 
 
+# La única dirección pública que se nombra: la de la versión publicada, en el README (D22).
+PUBLISHED_HOSTS = {"README.md": {"tiza2codigo.github.io"}}
+
+
 def test_RNF_4_install_docs_use_only_localhost_addresses():
     for name in ("README.md", "docs/INSTALLATION.md", ".env.example", "docker-compose.yml"):
         text = (REPO_ROOT / name).read_text("utf-8")
-        hosts = set(URL.findall(text))
+        hosts = set(URL.findall(text)) - PUBLISHED_HOSTS.get(name, set())
         assert hosts <= {"localhost", "127.0.0.1", "ollama", "api", "vision", "web"}, (name, hosts)
         assert set(IPV4.findall(text)) <= {"127.0.0.1"}, name
         assert {d for d in EMAIL.findall(text)} <= {"example.com"}, name

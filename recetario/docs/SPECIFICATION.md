@@ -1,6 +1,6 @@
 # Recetario IA — Especificación funcional
 
-Versión 1.3 · diciembre de 2026 (cambios respecto a versiones anteriores en la sección 9)
+Versión 1.4 · diciembre de 2026 (cambios respecto a versiones anteriores en la sección 9)
 
 ## 1. El problema
 
@@ -250,6 +250,15 @@ Estas interpretaciones no bloquean el trabajo, pero conviene revisarlas:
 12. **El texto compartido va en el idioma de la interfaz del dispositivo** (HU-14), que es el del sistema salvo que se haya cambiado en Ajustes (decisión 11). No incluye el contador de ingredientes quitados por la nevera (CA-07.3) ni el aviso de lista sin conexión: solo lo que hay que comprar.
 
 ## 9. Historial de cambios
+
+### Versión 1.4 · diciembre de 2026
+
+Leo publica una versión de prueba: la web en GitHub Pages y la API en Render, para usar la app sin instalar el servidor de casa. El servidor de casa no cambia y sigue siendo la forma de instalarla (RNF-4). Consecuencias en la especificación, solo para la versión publicada (arquitectura D22):
+
+- **Sección 2 y sección 7.** La versión publicada se usa desde Internet, que para el servidor de casa sigue fuera de alcance. Es pública y sin cuentas.
+- **R4.** La web publicada hace peticiones a un servicio externo: la API publicada, en otra dirección. No hay foto, así que ninguna imagen sale del dispositivo.
+- **R6 y decisión 9.** El plan y las alergias de la API publicada los comparten todas las personas que la usan, no solo una casa, y se pierden cuando el servicio se reinicia. Solo contienen datos de `data/`.
+- **HU-09 y CA-10.5.** Sin servicio de visión, la web publicada no ofrece la foto y abre directamente la lista a mano.
 
 ### Versión 1.3 · diciembre de 2026
 

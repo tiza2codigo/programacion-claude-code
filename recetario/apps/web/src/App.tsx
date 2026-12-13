@@ -39,7 +39,8 @@ function Layout() {
   );
 }
 
-export function App() {
+/** `vision`: si hay servicio de visión; la versión publicada no lo tiene (D22). */
+export function App({ vision = true }: { vision?: boolean }) {
   return (
     <Routes>
       <Route element={<Layout />}>
@@ -48,7 +49,7 @@ export function App() {
         <Route path="catalog/:recipeId" element={<RecipePage />} />
         <Route path="plan" element={<PlanPage />} />
         <Route path="shopping" element={<ShoppingPage />} />
-        <Route path="fridge" element={<FridgePage />} />
+        <Route path="fridge" element={<FridgePage vision={vision} />} />
         <Route path="settings" element={<SettingsPage />} />
         <Route path="*" element={<Navigate to="/catalog" replace />} />
       </Route>

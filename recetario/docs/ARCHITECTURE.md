@@ -1,6 +1,6 @@
 # Recetario IA — Arquitectura
 
-Versión 1.1 · diciembre de 2026 · basada en la especificación 1.2 (`docs/SPECIFICATION.md`)
+Versión 1.2 · diciembre de 2026 · basada en la especificación 1.4 (`docs/SPECIFICATION.md`)
 
 ## 1. Resumen
 
@@ -72,7 +72,7 @@ sequenceDiagram
 docker-compose.yml      el servidor de casa; compose.dev.yml (desarrollo) y compose.gpu.yml (GPU NVIDIA)
 infra/Caddyfile         proxy; infra/web.Caddyfile sirve la web compilada
 contracts/              openapi-api.json, openapi-vision.json (contrato entre equipos)
-services/api/           FastAPI · app/{db,loader,catalog,filters,allergies,planner,plan_store,shopping,matcher,resolve}.py · tests/
+services/api/           FastAPI · app/{db,loader,catalog,filters,allergies,planner,plan_store,shopping,matcher,resolve}.py · tests/ · Dockerfile.render (D22)
 services/vision/        FastAPI · app/{ollama_client,routes}.py · tests/ (Ollama simulado)
 packages/client/        TS · tipos generados, hooks (TanStack Query), i18n/{es,en}.json, format, stores, caché sin conexión, mocks MSW
 apps/web/               React + Vite + React Router
@@ -156,6 +156,11 @@ La API aplica siempre las **alergias guardadas de la casa**; el cliente no las e
 **D17. Copia sin conexión en el dispositivo.** *Por qué:* CA-05.3 y CA-06.8, para el súper. El cliente guarda la última respuesta de `GET /api/plan` y de `/shopping-list` (AsyncStorage en el móvil, localStorage en la web). Sin conexión las muestra en solo lectura, con un aviso.
 
 **D18. Compose para el servidor; el móvil se instala aparte.** *Por qué:* RNF-4. `docker compose up -d` levanta los cinco contenedores. La app móvil se instala con un build local de Expo, sin cuentas. Para desarrollo hay un `compose.dev.yml` con recarga en caliente de la API y la visión y el servidor de Vite, que se pide con `-f`. No se llama `compose.override.yml` porque Compose lo fusionaría solo con `docker compose up` y el servidor de casa arrancaría en modo de desarrollo. `vision` corre con el sistema de ficheros de solo lectura y sin volúmenes, así que la foto no tiene dónde escribirse (D12); `api`, `web` y `proxy` también son de solo lectura, salvo el volumen de la base y un `tmpfs`.
+
+**D22. Versión publicada: web en GitHub Pages y API en Render, sin visión.** *Por qué:* para probar la app sin instalar nada (especificación 1.4). Es la misma API y la misma web, cambiando solo cómo se construyen:
+- **API** (`services/api/Dockerfile.render`, contexto en la raíz de `recetario/`): lleva `data/` dentro, de root y de solo lectura (R1), y fija `RECETARIO_CORS_ORIGINS=https://tiza2codigo.github.io`. Con esa variable la API añade CORS solo para ese origen, sin credenciales; sin ella (el servidor de casa) no hay CORS (D14). Escucha en `$PORT`. La base va en el disco del contenedor, que en el plan gratuito no se conserva.
+- **Web** (`vite build --mode pages`): `base: "./"` para servirse en `/programacion-claude-code/recetario/`, rutas con `#` porque GitHub Pages no devuelve `index.html` en las rutas de una subcarpeta, la API en `VITE_API_URL` (que sale de la variable del repositorio `RECETARIO_API_URL`) y sin servicio de visión: no se ofrece la foto y no se llama a `/vision` (`src/deployment.ts`).
+- **Sin visión**, porque necesita Ollama con el modelo en local y no hay plan B en la nube (RNF-2).
 
 ### Idioma, nombres y datos de prueba
 

@@ -1,0 +1,205 @@
+name: recetario
+
+# Tests y empaquetado de Recetario IA (recetario/). Solo se lanza con cambios en recetario/ o en
+# este fichero. La publicación de la web está en pages.yml; la API la despliega Render desde main.
+
+on:
+  push:
+    branches: [main]
+    paths: ["recetario/**", ".github/workflows/recetario.yml"]
+  pull_request:
+    paths: ["recetario/**", ".github/workflows/recetario.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: recetario-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Expo no manda telemetría desde la CI.
+  EXPO_NO_TELEMETRY: "1"
+
+jobs:
+  api:
+    name: API (lint y tests)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recetario/services/api
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: recetario/services/api/uv.lock
+      - run: uv sync --locked
+      - name: Lint (ruff)
+        run: uv run ruff check .
+      - name: Tests
+        run: uv run pytest
+
+  vision:
+    name: Visión (lint y tests)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recetario/services/vision
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: recetario/services/vision/uv.lock
+      - run: uv sync --locked
+      - name: Lint (ruff)
+        run: uv run ruff check .
+      # Ollama simulado con respx en localhost: no se descarga ningún modelo.
+      - name: Tests
+        run: uv run pytest
+
+  infra:
+    name: Infraestructura (tests de Compose)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recetario/infra
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: recetario/infra/uv.lock
+      - run: uv sync --locked
+      # Sobre `docker compose config`, sin arrancar nada.
+      - name: Tests
+        run: uv run pytest
+
+  client:
+    name: Cliente compartido (tipos y tests)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recetario
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: recetario/package.json
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: recetario/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile --filter "@recetario/client..."
+      - run: pnpm --filter @recetario/client test
+
+  web:
+    name: Web (tipos, tests y build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recetario
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: recetario/package.json
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: recetario/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile --filter "@recetario/web..."
+      - run: pnpm --filter @recetario/web test
+      - name: Build (servidor de casa)
+        run: pnpm --filter @recetario/web build
+      # La de verdad la construye pages.yml con la variable RECETARIO_API_URL; aquí basta ver que
+      # se construye.
+      - name: Build (versión publicada)
+        run: pnpm --filter @recetario/web build:pages
+        env:
+          VITE_API_URL: http://localhost:8000
+
+  mobile:
+    name: Móvil (tipos, tests y empaquetado)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recetario
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: recetario/package.json
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: recetario/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile --filter "@recetario/mobile..."
+      - run: pnpm --filter @recetario/mobile test
+      # Paquetes JavaScript de iOS y Android (expo export), sin cuentas (D18).
+      - name: Empaquetado (expo export)
+        run: pnpm --filter @recetario/mobile export
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recetario-mobile-dist
+          path: recetario/apps/mobile/dist/
+          retention-days: 7
+
+  api-image:
+    name: Imagen de la API publicada (Render)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recetario
+    steps:
+      - uses: actions/checkout@v5
+      # El mismo Dockerfile y el mismo contexto (la raíz de recetario/) que usa Render.
+      - name: Construir la imagen
+        run: docker build -f services/api/Dockerfile.render -t recetario-api:render .
+      - name: Arrancarla como en Render (puerto en $PORT)
+        run: |
+          docker run -d --name api -e PORT=10000 -p 10000:10000 recetario-api:render
+          for _ in $(seq 30); do
+            curl -fsS http://localhost:10000/api/health && exit 0
+            sleep 1
+          done
+          docker logs api
+          exit 1
+      - name: Comprobar catálogo, CORS y permisos
+        run: |
+          set -euo pipefail
+          web=https://tiza2codigo.github.io
+
+          # El catálogo sale de data/, que va dentro de la imagen.
+          curl -fsS http://localhost:10000/api/recipes \
+            | python3 -c "import json, sys; n = len(json.load(sys.stdin)['recipes']); assert n == 120, n"
+
+          # El navegador solo puede leer las respuestas desde la web publicada.
+          allowed=$(curl -fsS -o /dev/null -D - -H "Origin: $web" http://localhost:10000/api/health)
+          grep -qi "^access-control-allow-origin: $web" <<<"$allowed" \
+            || { echo "::error::Falta CORS para $web"; exit 1; }
+          other=$(curl -sS -o /dev/null -D - -H "Origin: https://example.com" http://localhost:10000/api/health)
+          if grep -qi "^access-control-allow-origin" <<<"$other"; then
+            echo "::error::La API deja leer sus respuestas desde otro origen"; exit 1
+          fi
+          status=$(curl -sS -o /dev/null -w '%{http_code}' -X OPTIONS \
+            -H "Origin: https://example.com" -H "Access-Control-Request-Method: POST" \
+            http://localhost:10000/api/shopping-list)
+          [ "$status" = 400 ] || { echo "::error::Preflight de otro origen: $status"; exit 1; }
+
+          # Sin root y sin poder escribir en data/ (R1).
+          [ "$(docker exec api id -u)" = 10001 ] || { echo "::error::La API corre como root"; exit 1; }
+          if docker exec api sh -c 'echo x >> /data/recipes.json' 2>/dev/null; then
+            echo "::error::La API puede escribir en /data"; exit 1
+          fi
+
+          # Ni secretos ni ficheros de más en la imagen: solo el catálogo en /data.
+          [ "$(docker exec api ls /data | tr '\n' ' ')" = "ingredients.json meal_plan.json recipes.json " ] \
+            || { echo "::error::/data tiene ficheros de más"; docker exec api ls -la /data; exit 1; }
+      - name: Parar
+        if: always()
+        run: docker rm -f api || true

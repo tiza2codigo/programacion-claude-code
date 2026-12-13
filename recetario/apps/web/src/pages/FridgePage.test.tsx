@@ -524,3 +524,51 @@ describe('FridgePage · correction (HU-10)', () => {
     expect(screen.getByRole('searchbox', { name: 'Add ingredient' })).toBeInTheDocument();
   });
 });
+
+describe('FridgePage · published version, without vision service (D22)', () => {
+  it('CA-10.5: does not offer the photo and opens the list to type by hand', async () => {
+    const calls = serveFridge();
+    const user = userEvent.setup();
+    const { fridge } = renderApp('es', '/fridge', { vision: false });
+
+    expect(
+      screen.getByText(
+        'Esta versión de la web no analiza fotos, porque el modelo de visión solo funciona en el servidor de casa. Escribe a mano los ingredientes que tienes.',
+      ),
+    ).toBeInTheDocument();
+    expect(screen.queryByLabelText('Foto de la nevera')).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('button', { name: 'Escribir ingredientes a mano' }),
+    ).not.toBeInTheDocument();
+    expect(listed('Ingredientes de la nevera')).toEqual([]);
+
+    await user.type(screen.getByRole('searchbox', { name: 'Añadir ingrediente' }), 'toma');
+    await user.click(await screen.findByRole('button', { name: 'tomate' }));
+    await confirmList(user);
+    await screen.findByRole('region', { name: 'Recetas posibles' });
+    expect(fridge.get()).toEqual(['tomato']);
+    expect(calls.matches).toEqual([{ fridge: ['tomato'] }]);
+    expect(calls.detect).toEqual([]);
+  });
+
+  it('CA-10.5: says it in English and never calls the vision service', async () => {
+    serveFridge();
+    const requests: string[] = [];
+    const record = ({ request }: { request: Request }) => void requests.push(request.url);
+    server.events.on('request:start', record);
+    try {
+      renderApp('en', '/fridge', { vision: false });
+      expect(
+        screen.getByText(
+          "This version of the website doesn't analyse photos, because the vision model only runs on the home server. Type in the ingredients you have.",
+        ),
+      ).toBeInTheDocument();
+      expect(screen.queryByLabelText('Fridge photo')).not.toBeInTheDocument();
+      expect(screen.getByRole('heading', { name: 'Fridge ingredients' })).toBeInTheDocument();
+      expect(screen.getByRole('searchbox', { name: 'Add ingredient' })).toBeInTheDocument();
+    } finally {
+      server.events.removeListener('request:start', record);
+    }
+    expect(requests.filter((url) => new URL(url).pathname.startsWith('/vision'))).toEqual([]);
+  });
+});

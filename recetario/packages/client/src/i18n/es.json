@@ -125,6 +125,7 @@
   "fridge.suggestions.none": "Ningún ingrediente del catálogo contiene «{text}»",
   "fridge.search": "Buscar recetas",
   "fridge.intro.camera": "Haz una foto de la nevera y te digo qué ingredientes del catálogo veo.",
+  "fridge.intro.noVision": "Esta versión de la web no analiza fotos, porque el modelo de visión solo funciona en el servidor de casa. Escribe a mano los ingredientes que tienes.",
   "fridge.camera": "Hacer una foto",
   "fridge.gallery": "Elegir de la galería",
   "fridge.permission.camera": "La app no tiene permiso para usar la cámara. Puedes elegir una foto de la galería o escribir los ingredientes a mano.",

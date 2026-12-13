@@ -1,10 +1,11 @@
 """Aplicación FastAPI. Arranque: `uv run uvicorn app.main:app`."""
 
-from collections.abc import AsyncIterator
+from collections.abc import AsyncIterator, Sequence
 from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app import config, errors
@@ -41,7 +42,30 @@ def _install_error_handlers(app: FastAPI) -> None:
         return JSONResponse(status_code=status, content={"detail": {"code": code}})
 
 
-def create_app(*, data_dir: Path | None = None, db_path: Path | None = None) -> FastAPI:
+def _install_cors(app: FastAPI, origins: Sequence[str]) -> None:
+    """Deja que el navegador llame a la API desde `origins`, y solo desde ahí (D22).
+
+    Sin credenciales: la API no tiene cuentas ni cookies. Los métodos y cabeceras son los que usa
+    el cliente (`packages/client`).
+    """
+    if not origins:
+        return
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=list(origins),
+        allow_methods=["GET", "POST", "PUT", "PATCH"],
+        allow_headers=["Content-Type"],
+        allow_credentials=False,
+        max_age=600,
+    )
+
+
+def create_app(
+    *,
+    data_dir: Path | None = None,
+    db_path: Path | None = None,
+    cors_origins: Sequence[str] | None = None,
+) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         path = db_path or config.db_path()
@@ -56,6 +80,7 @@ def create_app(*, data_dir: Path | None = None, db_path: Path | None = None) -> 
 
     app = FastAPI(title=API_TITLE, version=API_VERSION, lifespan=lifespan)
     _install_error_handlers(app)
+    _install_cors(app, config.cors_origins() if cors_origins is None else cors_origins)
     for router in ROUTERS:
         app.include_router(router)
     return app

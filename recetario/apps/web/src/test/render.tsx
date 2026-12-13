@@ -18,7 +18,7 @@ export const BASE_URL = 'http://localhost:8080';
 export function renderApp(
   language: Language,
   path = '/',
-  { storage = memoryStorage(), fridge = createFridgeStore() } = {},
+  { storage = memoryStorage(), fridge = createFridgeStore(), vision = true } = {},
 ) {
   const queryClient = createQueryClient();
   const result = render(
@@ -30,7 +30,7 @@ export function renderApp(
         queryClient={queryClient}
       >
         <MemoryRouter initialEntries={[path]}>
-          <App />
+          <App vision={vision} />
         </MemoryRouter>
       </RecetarioProvider>
     </I18nProvider>,

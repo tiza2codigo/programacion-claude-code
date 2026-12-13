@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter } from 'react-router';
+import { BrowserRouter, HashRouter } from 'react-router';
 import {
   RecetarioProvider,
   createApiClient,
@@ -11,6 +11,7 @@ import {
   type KeyValueStorage,
 } from '@recetario/client';
 import { App } from './App.tsx';
+import { deploymentFor } from './deployment.ts';
 import { I18nProvider } from './i18n.tsx';
 
 const root = document.getElementById('root');
@@ -25,8 +26,15 @@ function deviceStorage(): KeyValueStorage {
   }
 }
 
-// La web habla con el servidor desde el que se abre (D14, CA-08.1).
-const api = createApiClient({ baseUrl: window.location.origin });
+// En casa, la web habla con el servidor desde el que se abre (D14, CA-08.1); la versión publicada,
+// con la API publicada (D22).
+const deployment = deploymentFor(
+  import.meta.env.MODE,
+  import.meta.env.VITE_API_URL,
+  window.location.origin,
+);
+const api = createApiClient({ baseUrl: deployment.apiBaseUrl });
+const Router = deployment.hashRouter ? HashRouter : BrowserRouter;
 
 createRoot(root).render(
   <StrictMode>
@@ -37,9 +45,9 @@ createRoot(root).render(
         fridge={createFridgeStore()}
         queryClient={createQueryClient()}
       >
-        <BrowserRouter>
-          <App />
-        </BrowserRouter>
+        <Router>
+          <App vision={deployment.vision} />
+        </Router>
       </RecetarioProvider>
     </I18nProvider>
   </StrictMode>,

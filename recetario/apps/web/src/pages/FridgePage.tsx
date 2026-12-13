@@ -8,6 +8,9 @@
  * guarda en el navegador y la referencia al fichero se suelta en cuanto el análisis sale bien.
  * La lista que se corrige vive en el estado de la pantalla; «Buscar recetas» la deja como nevera
  * confirmada de la sesión (CA-10.4), solo en memoria (R5), y con ella se buscan las recetas.
+ *
+ * Sin servicio de visión (la versión publicada, D22) no se ofrece la foto: la pantalla abre
+ * directamente la lista a mano (CA-10.5) y no hace ninguna petición a `/vision`.
  */
 import { useId, useRef, useState, type ChangeEvent } from 'react';
 import { Link } from 'react-router';
@@ -28,7 +31,7 @@ import { useI18n } from '../i18n.tsx';
 /** Lista que se está corrigiendo y de dónde sale (CA-10.5: a mano, la misma pantalla). */
 type Draft = { id: number; source: 'photo' | 'manual'; ingredients: readonly Ingredient[] };
 
-export function FridgePage() {
+export function FridgePage({ vision = true }: { vision?: boolean }) {
   const { t } = useI18n();
   const { fridge } = useRecetario();
   const inputId = useId();
@@ -36,7 +39,9 @@ export function FridgePage() {
   // Solo mientras se analiza o hace falta «Reintentar» (CA-09.6).
   const pendingPhoto = useRef<File | null>(null);
   const detect = useDetectIngredients();
-  const [draft, setDraft] = useState<Draft | null>(null);
+  const [draft, setDraft] = useState<Draft | null>(
+    vision ? null : { id: 0, source: 'manual', ingredients: [] },
+  );
   const drafts = useRef(0);
   const startDraft = (source: Draft['source'], ingredients: readonly Ingredient[]) =>
     setDraft({ id: ++drafts.current, source, ingredients });
@@ -87,19 +92,25 @@ export function FridgePage() {
   return (
     <>
       <h1>{t('nav.fridge')}</h1>
-      <p>{t('fridge.intro')}</p>
-      <p>
-        <label htmlFor={inputId}>{t('fridge.photo')}</label>{' '}
-        <input
-          ref={input}
-          id={inputId}
-          type="file"
-          accept="image/jpeg,image/png,image/webp"
-          disabled={detect.isPending}
-          onChange={onPick}
-        />
-      </p>
-      {!detect.isError && <p>{manualButton}</p>}
+      {vision ? (
+        <>
+          <p>{t('fridge.intro')}</p>
+          <p>
+            <label htmlFor={inputId}>{t('fridge.photo')}</label>{' '}
+            <input
+              ref={input}
+              id={inputId}
+              type="file"
+              accept="image/jpeg,image/png,image/webp"
+              disabled={detect.isPending}
+              onChange={onPick}
+            />
+          </p>
+          {!detect.isError && <p>{manualButton}</p>}
+        </>
+      ) : (
+        <p>{t('fridge.intro.noVision')}</p>
+      )}
 
       {detect.isPending && (
         <p role="status" aria-busy="true">
