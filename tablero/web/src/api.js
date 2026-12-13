@@ -29,11 +29,26 @@ export const api = {
   register: (username, password) =>
     request('/auth/register', { method: 'POST', body: { username, password } }),
   logout: () => request('/auth/logout', { method: 'POST' }),
-  listTasks: () => request('/tasks'),
-  // beforeId: undefined = solo cambiar de columna; null = al final; id = antes de esa tarea
-  moveTask: (id, column, beforeId) =>
+  // Una página de la columna; `after` es la última tarea ya cargada ({ id, position }).
+  columnTasks: (column, { limit, assignee, after } = {}) => {
+    const params = new URLSearchParams()
+    if (limit !== undefined) params.set('limit', limit)
+    if (assignee) params.set('assignee', assignee)
+    if (after) {
+      params.set('after_position', after.position)
+      params.set('after_id', after.id)
+    }
+    return request(`/columns/${column}/tasks?${params}`)
+  },
+  // place: undefined = solo cambiar de columna; { before: id | null } o { after: id }
+  moveTask: (id, column, place) =>
     request(`/tasks/${id}`, {
       method: 'PATCH',
-      body: beforeId === undefined ? { column } : { column, before_id: beforeId },
+      body:
+        place === undefined
+          ? { column }
+          : 'after' in place
+            ? { column, after_id: place.after }
+            : { column, before_id: place.before },
     }),
 }

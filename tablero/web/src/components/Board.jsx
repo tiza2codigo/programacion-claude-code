@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { COLUMNS } from '../columns.js'
 import Column from './Column.jsx'
 
-export default function Board({ tasks, onAdvance, onMove }) {
+// columns: columna → tareas que se ven (ya ordenadas); pages: columna → paginación
+export default function Board({ columns, pages, loadingMore, onLoadMore, onAdvance, onMove }) {
   // id de la tarjeta que se está arrastrando (para atenuarla)
   const [dragging, setDragging] = useState(null)
 
@@ -12,7 +13,10 @@ export default function Board({ tasks, onAdvance, onMove }) {
         <Column
           key={col.id}
           column={col}
-          tasks={tasks.filter((t) => t.column === col.id)}
+          tasks={columns[col.id]}
+          page={pages[col.id]}
+          loadingMore={Boolean(loadingMore[col.id])}
+          onLoadMore={() => onLoadMore(col.id)}
           onAdvance={onAdvance}
           onMove={onMove}
           dragging={dragging}

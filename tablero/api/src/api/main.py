@@ -8,19 +8,20 @@ from fastapi import (
     Depends,
     FastAPI,
     HTTPException,
+    Query,
     Response,
     WebSocket,
     WebSocketDisconnect,
     status,
 )
 from fastapi.concurrency import run_in_threadpool
-from sqlmodel import Session, col, func, select
+from sqlmodel import Session, col, func, select, tuple_
 
 from . import auth, events
 from .auth import CurrentUser
 from .db import engine, get_session
 from .events import hub
-from .models import STATUSES, Stats, Task, TaskCreate, TaskMove, TaskRead, User
+from .models import STATUSES, Stats, Status, Task, TaskCreate, TaskMove, TaskPage, TaskRead, User
 
 SessionDep = Annotated[Session, Depends(get_session)]
 
@@ -50,7 +51,36 @@ def _get_task(session: Session, task_id: int) -> Task:
 
 @app.get("/tasks", response_model=list[TaskRead])
 def list_tasks(session: SessionDep, _user: CurrentUser):
+    # Todas las tareas de golpe: la web ya no la usa (pide las columnas por páginas).
     return session.exec(_ordered()).all()
+
+
+@app.get("/columns/{column}/tasks", response_model=TaskPage)
+def column_tasks(
+    column: Status,
+    session: SessionDep,
+    _user: CurrentUser,
+    limit: Annotated[int, Query(ge=0, le=1000)] = 50,
+    assignee: str | None = None,
+    after_position: int | None = None,
+    after_id: int | None = None,
+):
+    """Una página de la columna, en orden. La siguiente página empieza después de
+    la última tarea recibida: se pasan su `position` y su `id` (paginación por clave,
+    no por desplazamiento, así que no se salta ni repite tareas al cambiar las de antes)."""
+    if (after_position is None) != (after_id is None):
+        raise HTTPException(
+            status.HTTP_422_UNPROCESSABLE_CONTENT, "after_position y after_id van juntos"
+        )
+    where = [Task.column == column]
+    if assignee is not None:
+        where.append(Task.assignee == assignee)
+    total = session.exec(select(func.count()).select_from(Task).where(*where)).one()
+    query = select(Task).where(*where)
+    if after_id is not None:
+        query = query.where(tuple_(Task.position, Task.id) > tuple_(after_position, after_id))
+    tasks = session.exec(query.order_by(Task.position, Task.id).limit(limit)).all() if limit else []
+    return TaskPage(tasks=tasks, total=total)
 
 
 @app.post("/tasks", status_code=status.HTTP_201_CREATED, response_model=TaskRead)
@@ -82,14 +112,16 @@ def _set_column(task: Task, column: str) -> None:
 def _move(session: Session, task: Task, data: TaskMove) -> list[Task]:
     """Aplica el movimiento y devuelve las tareas que han cambiado."""
     changes_column = task.column != data.column
-    if "before_id" not in data.model_fields_set:
+    after = "after_id" in data.model_fields_set
+    if not after and "before_id" not in data.model_fields_set:
         if not changes_column:
             return []
         task.position = _next_position(session, data.column)
         _set_column(task, data.column)
         return [task]
 
-    if data.before_id == task.id and not changes_column:
+    reference = data.after_id if after else data.before_id
+    if reference == task.id and not changes_column:
         return []
     siblings = list(
         session.exec(
@@ -98,14 +130,16 @@ def _move(session: Session, task: Task, data: TaskMove) -> list[Task]:
             .order_by(Task.position, Task.id)
         )
     )
-    if data.before_id is None:
+    if reference is None:
         index = len(siblings)
     else:
-        index = next((i for i, t in enumerate(siblings) if t.id == data.before_id), None)
+        index = next((i for i, t in enumerate(siblings) if t.id == reference), None)
         if index is None:
             raise HTTPException(
                 status.HTTP_422_UNPROCESSABLE_CONTENT, "La tarea de referencia no está en esa columna"
             )
+        if after:
+            index += 1
     siblings.insert(index, task)
     if changes_column:
         _set_column(task, data.column)
@@ -166,12 +200,15 @@ async def task_events(ws: WebSocket):
     if not _same_origin(ws):
         await ws.close(code=status.WS_1008_POLICY_VIOLATION)  # rechaza el handshake (403)
         return
+    user = await run_in_threadpool(_ws_user, ws.cookies.get(auth.COOKIE_NAME))
     await ws.accept()
     # Se acepta antes de cerrar para que el navegador reciba el código 1008 y sepa
     # que la sesión no es válida (si se rechaza el handshake solo ve 1006).
-    if await run_in_threadpool(_ws_user, ws.cookies.get(auth.COOKIE_NAME)) is None:
+    if user is None:
         await ws.close(code=status.WS_1008_POLICY_VIOLATION, reason="Inicia sesión para continuar")
         return
+    # Se registra nada más aceptar, sin esperas por medio: al abrirse, el navegador pide
+    # la lista y no debe perderse ningún aviso de lo que cambie mientras tanto.
     hub.connect(ws)
     try:
         while True:
