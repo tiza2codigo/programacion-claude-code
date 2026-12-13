@@ -13,6 +13,7 @@ from conftest import PASSWORD, login
     ("method", "path"),
     [
         ("get", "/tasks"),
+        ("get", "/columns/todo/tasks"),
         ("post", "/tasks"),
         ("patch", "/tasks/1"),
         ("delete", "/tasks/1"),
@@ -145,6 +146,83 @@ def test_reordenar_con_referencia_invalida(leo):
     assert leo.patch(f"/tasks/{todo[0]}", json={"column": "doing", "before_id": todo[1]}).status_code == 422
     assert leo.patch(f"/tasks/{todo[0]}", json={"column": "doing", "before_id": 9999}).status_code == 422
     assert _column_ids(leo, "doing") == doing
+
+
+def test_mover_despues_de_una_tarea(leo):
+    todo, doing = _column_ids(leo, "todo"), _column_ids(leo, "doing")
+    r = leo.patch(f"/tasks/{todo[0]}", json={"column": "doing", "after_id": doing[0]})
+    assert r.status_code == 200
+    assert _column_ids(leo, "doing") == [doing[0], todo[0], *doing[1:]]
+    # Dentro de la misma columna, detrás de la última
+    leo.patch(f"/tasks/{todo[0]}", json={"column": "doing", "after_id": doing[-1]})
+    assert _column_ids(leo, "doing") == [*doing, todo[0]]
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        {"column": "doing", "before_id": None, "after_id": 1},
+        {"column": "doing", "after_id": None},
+        {"column": "doing", "after_id": 9999},
+    ],
+)
+def test_mover_despues_con_referencia_invalida(leo, body):
+    assert leo.patch(f"/tasks/{_column_ids(leo, 'todo')[0]}", json=body).status_code == 422
+
+
+# --- Paginación por columna --------------------------------------------------
+
+
+def _pages(client, column, limit, **params):
+    ids, after = [], {}
+    while True:
+        page = client.get(f"/columns/{column}/tasks", params={"limit": limit, **params, **after}).json()
+        ids += [t["id"] for t in page["tasks"]]
+        if len(page["tasks"]) < limit:
+            return ids, page["total"]
+        last = page["tasks"][-1]
+        after = {"after_position": last["position"], "after_id": last["id"]}
+
+
+@pytest.mark.parametrize("column", ["todo", "doing", "done"])
+def test_paginas_de_una_columna_en_orden(leo, column):
+    ids, total = _pages(leo, column, limit=7)
+    assert ids == _column_ids(leo, column)
+    assert total == len(ids)
+
+
+def test_pagina_por_defecto_y_solo_total(leo):
+    page = leo.get("/columns/todo/tasks").json()
+    assert page["total"] == 25
+    assert [t["id"] for t in page["tasks"]] == _column_ids(leo, "todo")
+    assert leo.get("/columns/todo/tasks", params={"limit": 0}).json() == {"tasks": [], "total": 25}
+
+
+def test_paginas_filtradas_por_usuario(leo):
+    ids, total = _pages(leo, "todo", limit=1, assignee="leo")
+    expected = [t["id"] for t in leo.get("/users/leo/tasks").json() if t["column"] == "todo"]
+    assert ids == expected
+    assert total == len(expected) > 1
+
+
+def test_la_pagina_siguiente_no_repite_ni_salta_al_mover_las_anteriores(leo):
+    ids = _column_ids(leo, "todo")
+    first = leo.get("/columns/todo/tasks", params={"limit": 5}).json()["tasks"]
+    # Alguien sube al principio una tarea de más abajo: lo cargado no cambia de orden
+    leo.patch(f"/tasks/{ids[10]}", json={"column": "todo", "before_id": ids[0]})
+    # La web se entera de la nueva posición de su última tarjeta por el WebSocket
+    last = next(t for t in leo.get("/tasks").json() if t["id"] == first[-1]["id"])
+    rest, _ = _pages(leo, "todo", limit=5, after_position=last["position"], after_id=last["id"])
+    assert rest == [i for i in ids[5:] if i != ids[10]]
+
+
+@pytest.mark.parametrize(
+    "params",
+    [{"limit": -1}, {"limit": 1001}, {"after_id": 3}, {"after_position": 3}],
+)
+def test_paginacion_con_parametros_invalidos(leo, params):
+    assert leo.get("/columns/todo/tasks", params=params).status_code == 422
+    assert leo.get("/columns/archivada/tasks").status_code == 422
 
 
 def test_borrar_propia(leo):

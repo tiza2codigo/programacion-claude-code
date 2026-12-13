@@ -49,6 +49,40 @@ El WebSocket exige la cookie de sesión y que el `Origin` coincida con el host. 
 conexiones se guardan en memoria, así que la API tiene que correr en **un solo
 proceso** (como con `fastapi dev` y `fastapi run` por defecto).
 
+## Paginación
+
+La web no pide todas las tareas: carga cada columna por páginas de 50 con
+`GET /columns/{columna}/tasks?limit=50[&assignee=leo]`, que devuelve `{"tasks": [...], "total": N}`.
+La página siguiente se pide con la `position` y el `id` de la última tarea recibida
+(`&after_position=…&after_id=…`): es paginación por clave, con el índice
+`(column, position, id)`, así que cuesta lo mismo en la primera página que en la página 300.
+El botón «Cargar más» de cada columna trae la siguiente, y el contador de la columna
+es el total del servidor. `GET /tasks` sigue devolviendo todas, pero la web ya no la usa.
+
+Al soltar una tarjeta debajo de la última cargada de una columna que tiene más páginas, se
+envía `after_id` (justo detrás de esa) en lugar de mandarla al final de la columna.
+
+Primera carga con 50.000 tareas (medida con Chromium, web compilada, mediana de 4):
+
+|                               | Antes (todas)  | Ahora (páginas) |
+| ----------------------------- | -------------- | --------------- |
+| Hasta ver la primera tarjeta  | 23,0 s         | 0,44 s          |
+| Hasta que la página responde  | 44,6 s         | 0,55 s          |
+| Tarea más larga del hilo      | 22,0 s         | 0,1 s           |
+| Datos de la API               | 21,7 MB        | 52 kB           |
+| Tarjetas / nodos en el DOM    | 50.000 / 549 k | 150 / 1,7 k     |
+| Memoria JS                    | 188 MB         | 10 MB           |
+
+Para medir solo la API (sin navegador, base de datos temporal con tareas sintéticas):
+
+```sh
+cd api
+uv run python scripts/medir_primera_carga.py 50000
+```
+
+Para probar la web a mano con muchas tareas: `uv run python -m api.seed --new --sinteticas 50000`
+(¡borra la base de datos! usa `DATABASE_URL` para apuntar a otra).
+
 ## Pruebas
 
 ```sh

@@ -125,3 +125,40 @@ test('si dos personas mueven la misma tarjeta a la vez, todos acaban viéndola e
 
   await Promise.all([leo, ana, noa].map((p) => p.context().close()))
 })
+
+// Va la última: añade tareas a «Por hacer» para que no quepa en una página (50).
+test('las columnas largas se cargan por páginas y se puede soltar debajo de lo cargado', async ({ page }) => {
+  // Que quepan 50 tarjetas sin desplazar la página durante el arrastre (ver TALL_VIEWPORT)
+  await page.setViewportSize({ width: 1280, height: 9000 })
+  await login(page, 'leo')
+  const todo = column(page, 'Por hacer')
+  const count = todo.getByTestId('column-count')
+  const extra = 55 - Number(await count.textContent())
+  for (let i = 1; i <= extra; i++) {
+    const r = await page.request.post('/api/tasks', { data: { title: `Relleno ${i}` } })
+    expect(r.ok()).toBeTruthy()
+  }
+
+  await page.reload()
+  await expect(count).toHaveText('55')
+  await expect(todo.getByTestId('task-card')).toHaveCount(50)
+  const more = todo.getByRole('button', { name: 'Cargar más (quedan 5)' })
+  await expect(more).toBeVisible()
+
+  // Soltar debajo de la última tarjeta cargada la deja justo detrás, a la vista
+  const doing = column(page, 'En curso')
+  const moved = await doing.getByTestId('task-card').first().getByRole('heading').textContent()
+  await card(doing, moved).dragTo(more)
+  await expect(count).toHaveText('56')
+  await expect(todo.getByTestId('task-card')).toHaveCount(51)
+  await expect(todo.getByTestId('task-card').last()).toContainText(moved)
+
+  // Al recargar, la movida es la 51.ª: viene con la segunda página
+  await page.reload()
+  await expect(todo.getByTestId('task-card')).toHaveCount(50)
+  await todo.getByRole('button', { name: 'Cargar más (quedan 6)' }).click()
+  await expect(todo.getByTestId('task-card')).toHaveCount(56)
+  await expect(todo.getByTestId('task-card').nth(50)).toContainText(moved)
+  await expect(todo.getByTestId('task-card').last()).toContainText(`Relleno ${extra}`)
+  await expect(todo.getByRole('button', { name: /Cargar más/ })).toHaveCount(0)
+})

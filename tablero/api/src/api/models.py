@@ -1,8 +1,8 @@
 from datetime import UTC, date, datetime
 from typing import Annotated, Literal
 
-from pydantic import StringConstraints
-from sqlalchemy import JSON
+from pydantic import StringConstraints, model_validator
+from sqlalchemy import JSON, Index
 from sqlalchemy import Column as SAColumn
 from sqlmodel import Field, SQLModel
 
@@ -67,6 +67,12 @@ class Task(SQLModel, table=True):
     completed_at: date | None = None
     due_date: date | None = None
 
+    __table_args__ = (
+        # Páginas de una columna en orden (y lo mismo filtrando por usuario)
+        Index("ix_task_column_position", "column", "position", "id"),
+        Index("ix_task_assignee_column_position", "assignee", "column", "position", "id"),
+    )
+
 
 # Esquemas de entrada y salida de la API
 
@@ -84,6 +90,17 @@ class TaskMove(SQLModel):
     # Si se envía, la tarea se coloca justo antes de esta (None = al final de la columna).
     # Si no se envía, solo se cambia de columna (al final) y no se reordena.
     before_id: int | None = None
+    # Alternativa a before_id: justo después de esta tarea. La web la usa al soltar
+    # debajo de la última tarjeta cargada de una columna que tiene más páginas.
+    after_id: int | None = None
+
+    @model_validator(mode="after")
+    def _one_reference(self):
+        if {"before_id", "after_id"} <= self.model_fields_set:
+            raise ValueError("Envía before_id o after_id, no los dos")
+        if "after_id" in self.model_fields_set and self.after_id is None:
+            raise ValueError("after_id no puede ser null")
+        return self
 
 
 class TaskRead(SQLModel):
@@ -98,6 +115,12 @@ class TaskRead(SQLModel):
     created_at: date
     completed_at: date | None
     due_date: date | None
+
+
+class TaskPage(SQLModel):
+    tasks: list[TaskRead]
+    # Tareas de la columna (con el filtro aplicado), no solo las de esta página
+    total: int
 
 
 class Stats(SQLModel):

@@ -1,12 +1,24 @@
 import { useRef, useState } from 'react'
-import { byPosition } from '../tasks.js'
 import TaskCard, { DRAG_TYPE } from './TaskCard.jsx'
 
 const isTaskDrag = (e) => e.dataTransfer.types.includes(DRAG_TYPE)
 
-export default function Column({ column, tasks, onAdvance, onMove, dragging, onDragChange }) {
+// `tasks` son las tarjetas cargadas, ya en orden; `page` dice si hay más y cuántas son.
+export default function Column({
+  column,
+  tasks: sorted,
+  page,
+  loadingMore,
+  onLoadMore,
+  onAdvance,
+  onMove,
+  dragging,
+  onDragChange,
+}) {
   const headingId = `col-${column.id}`
-  const sorted = [...tasks].sort(byPosition)
+  const hasMore = page ? !page.complete : false
+  const total = page?.total ?? sorted.length
+  const remaining = Math.max(0, total - sorted.length)
   const listRef = useRef(null)
   // Hueco donde caería la tarjeta (índice entre las tarjetas visibles) o null
   const [dropIndex, setDropIndex] = useState(null)
@@ -39,7 +51,13 @@ export default function Column({ column, tasks, onAdvance, onMove, dragging, onD
     const i = indexAt(e.clientY)
     setDropIndex(null)
     onDragChange(null)
-    if (id) onMove(id, column.id, sorted[i]?.id ?? null)
+    if (!id) return
+    // Debajo de la última tarjeta cargada: justo detrás de ella, no al final de la
+    // columna (que puede estar muchas páginas más abajo).
+    const last = sorted.at(-1)
+    if (i < sorted.length) onMove(id, column.id, { before: sorted[i].id })
+    else if (hasMore && last) onMove(id, column.id, { after: last.id })
+    else onMove(id, column.id, { before: null })
   }
 
   const indicator = (
@@ -64,7 +82,7 @@ export default function Column({ column, tasks, onAdvance, onMove, dragging, onD
         <span
           className="rounded-full bg-white px-2 py-0.5 text-xs font-semibold text-zinc-700 dark:bg-zinc-800 dark:text-zinc-200"
         >
-          <span data-testid="column-count">{tasks.length}</span>
+          <span data-testid="column-count">{total}</span>
           <span className="sr-only"> tareas</span>
         </span>
       </header>
@@ -83,6 +101,16 @@ export default function Column({ column, tasks, onAdvance, onMove, dragging, onD
         ])}
         {dropIndex === sorted.length && indicator}
       </ul>
+      {hasMore && (
+        <button
+          type="button"
+          onClick={onLoadMore}
+          disabled={loadingMore}
+          className="mt-3 rounded-lg px-3 py-2 text-sm font-medium text-indigo-700 hover:bg-white/70 focus-visible:outline-2 focus-visible:outline-indigo-500 disabled:opacity-60 dark:text-indigo-300 dark:hover:bg-zinc-800"
+        >
+          {loadingMore ? 'Cargando…' : `Cargar más (quedan ${remaining.toLocaleString('es')})`}
+        </button>
+      )}
     </section>
   )
 }
