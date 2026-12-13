@@ -1,0 +1,30 @@
+# Node
+node_modules/
+dist/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Bases de datos locales
+*.db
+*.db-journal
+*.sqlite3
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Entorno y editores
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store

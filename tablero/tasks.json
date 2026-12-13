@@ -1,0 +1,874 @@
+[
+  {
+    "id": 1,
+    "title": "Mejorar la página de ajustes",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "frontend"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-05-02",
+    "due_date": "2026-05-19",
+    "completed_at": "2026-05-09",
+    "position": 1
+  },
+  {
+    "id": 2,
+    "title": "Documentar la copia de seguridad",
+    "column": "todo",
+    "priority": "medium",
+    "labels": [
+      "tests"
+    ],
+    "assignee": "ana",
+    "created_at": "2026-01-26",
+    "due_date": "2026-02-16",
+    "completed_at": null,
+    "position": 1
+  },
+  {
+    "id": 3,
+    "title": "Revisar el botón de guardar",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "docs",
+      "frontend"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-02-14",
+    "due_date": "2026-03-10",
+    "completed_at": "2026-03-03",
+    "position": 2
+  },
+  {
+    "id": 4,
+    "title": "Probar el formulario de registro",
+    "column": "todo",
+    "priority": "medium",
+    "labels": [
+      "bug",
+      "frontend"
+    ],
+    "assignee": "biel",
+    "created_at": "2026-03-12",
+    "due_date": "2026-03-31",
+    "completed_at": null,
+    "position": 2
+  },
+  {
+    "id": 5,
+    "title": "Preparar el calendario",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "bug"
+    ],
+    "assignee": null,
+    "created_at": "2026-01-13",
+    "due_date": "2026-01-28",
+    "completed_at": "2026-01-21",
+    "position": 3
+  },
+  {
+    "id": 6,
+    "title": "Diseñar el modo oscuro",
+    "column": "todo",
+    "priority": "high",
+    "labels": [
+      "docs",
+      "tests"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-03-13",
+    "due_date": "2026-03-29",
+    "completed_at": null,
+    "position": 3
+  },
+  {
+    "id": 7,
+    "title": "Mejorar la pantalla de inicio",
+    "column": "doing",
+    "priority": "medium",
+    "labels": [
+      "bug"
+    ],
+    "assignee": null,
+    "created_at": "2026-02-23",
+    "due_date": "2026-02-28",
+    "completed_at": null,
+    "position": 1
+  },
+  {
+    "id": 8,
+    "title": "Preparar el panel de estadísticas",
+    "column": "todo",
+    "priority": "low",
+    "labels": [
+      "design",
+      "docs"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-04-18",
+    "due_date": "2026-04-24",
+    "completed_at": null,
+    "position": 4
+  },
+  {
+    "id": 9,
+    "title": "Documentar el filtro por etiquetas",
+    "column": "doing",
+    "priority": "medium",
+    "labels": [
+      "frontend",
+      "tests"
+    ],
+    "assignee": "biel",
+    "created_at": "2026-01-27",
+    "due_date": "2026-01-30",
+    "completed_at": null,
+    "position": 2
+  },
+  {
+    "id": 10,
+    "title": "Implementar el modo oscuro",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "bug"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-01-11",
+    "due_date": "2026-01-31",
+    "completed_at": "2026-01-17",
+    "position": 4
+  },
+  {
+    "id": 11,
+    "title": "Diseñar las notificaciones",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "backend",
+      "frontend"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-01-09",
+    "due_date": "2026-01-27",
+    "completed_at": "2026-01-13",
+    "position": 5
+  },
+  {
+    "id": 12,
+    "title": "Arreglar la página de ajustes",
+    "column": "todo",
+    "priority": "high",
+    "labels": [
+      "frontend"
+    ],
+    "assignee": null,
+    "created_at": "2026-04-21",
+    "due_date": "2026-05-20",
+    "completed_at": null,
+    "position": 5
+  },
+  {
+    "id": 13,
+    "title": "Implementar la búsqueda",
+    "column": "todo",
+    "priority": "high",
+    "labels": [
+      "backend",
+      "frontend"
+    ],
+    "assignee": null,
+    "created_at": "2026-04-18",
+    "due_date": "2026-05-02",
+    "completed_at": null,
+    "position": 6
+  },
+  {
+    "id": 14,
+    "title": "Preparar la búsqueda",
+    "column": "todo",
+    "priority": "high",
+    "labels": [
+      "backend"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-04-01",
+    "due_date": "2026-04-05",
+    "completed_at": null,
+    "position": 7
+  },
+  {
+    "id": 15,
+    "title": "Mejorar el calendario",
+    "column": "done",
+    "priority": "high",
+    "labels": [
+      "frontend",
+      "tests"
+    ],
+    "assignee": "biel",
+    "created_at": "2026-04-06",
+    "due_date": "2026-04-25",
+    "completed_at": "2026-04-24",
+    "position": 6
+  },
+  {
+    "id": 16,
+    "title": "Arreglar la copia de seguridad",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "docs",
+      "tests"
+    ],
+    "assignee": null,
+    "created_at": "2026-04-12",
+    "due_date": "2026-05-08",
+    "completed_at": "2026-04-28",
+    "position": 7
+  },
+  {
+    "id": 17,
+    "title": "Implementar la página de ajustes",
+    "column": "todo",
+    "priority": "low",
+    "labels": [
+      "docs"
+    ],
+    "assignee": "ana",
+    "created_at": "2026-02-04",
+    "due_date": "2026-02-13",
+    "completed_at": null,
+    "position": 8
+  },
+  {
+    "id": 18,
+    "title": "Diseñar los comentarios",
+    "column": "done",
+    "priority": "high",
+    "labels": [
+      "docs",
+      "frontend"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-02-17",
+    "due_date": "2026-03-15",
+    "completed_at": "2026-02-22",
+    "position": 8
+  },
+  {
+    "id": 19,
+    "title": "Documentar el modo oscuro",
+    "column": "todo",
+    "priority": "high",
+    "labels": [
+      "bug",
+      "frontend"
+    ],
+    "assignee": null,
+    "created_at": "2026-03-10",
+    "due_date": "2026-04-08",
+    "completed_at": null,
+    "position": 9
+  },
+  {
+    "id": 20,
+    "title": "Diseñar el formulario de registro",
+    "column": "todo",
+    "priority": "low",
+    "labels": [
+      "backend",
+      "bug"
+    ],
+    "assignee": "ana",
+    "created_at": "2026-01-14",
+    "due_date": "2026-01-18",
+    "completed_at": null,
+    "position": 10
+  },
+  {
+    "id": 21,
+    "title": "Mejorar los mensajes de error",
+    "column": "doing",
+    "priority": "high",
+    "labels": [
+      "design",
+      "frontend"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-04-07",
+    "due_date": "2026-04-26",
+    "completed_at": null,
+    "position": 3
+  },
+  {
+    "id": 22,
+    "title": "Documentar la página de ajustes",
+    "column": "todo",
+    "priority": "high",
+    "labels": [
+      "backend",
+      "frontend"
+    ],
+    "assignee": null,
+    "created_at": "2026-04-30",
+    "due_date": "2026-05-30",
+    "completed_at": null,
+    "position": 11
+  },
+  {
+    "id": 23,
+    "title": "Arreglar el calendario",
+    "column": "done",
+    "priority": "high",
+    "labels": [
+      "backend"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-02-16",
+    "due_date": "2026-03-11",
+    "completed_at": "2026-02-25",
+    "position": 9
+  },
+  {
+    "id": 24,
+    "title": "Revisar la carga de archivos",
+    "column": "done",
+    "priority": "high",
+    "labels": [
+      "frontend",
+      "tests"
+    ],
+    "assignee": null,
+    "created_at": "2026-04-24",
+    "due_date": "2026-05-16",
+    "completed_at": "2026-04-30",
+    "position": 10
+  },
+  {
+    "id": 25,
+    "title": "Arreglar los comentarios",
+    "column": "todo",
+    "priority": "low",
+    "labels": [
+      "backend",
+      "tests"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-05-04",
+    "due_date": "2026-05-29",
+    "completed_at": null,
+    "position": 12
+  },
+  {
+    "id": 26,
+    "title": "Diseñar los mensajes de error",
+    "column": "done",
+    "priority": "high",
+    "labels": [
+      "design",
+      "docs"
+    ],
+    "assignee": null,
+    "created_at": "2026-04-28",
+    "due_date": "2026-05-01",
+    "completed_at": "2026-05-02",
+    "position": 11
+  },
+  {
+    "id": 27,
+    "title": "Implementar las notificaciones",
+    "column": "done",
+    "priority": "low",
+    "labels": [
+      "design",
+      "docs"
+    ],
+    "assignee": null,
+    "created_at": "2026-02-27",
+    "due_date": "2026-03-27",
+    "completed_at": "2026-03-02",
+    "position": 12
+  },
+  {
+    "id": 28,
+    "title": "Diseñar la exportación a CSV",
+    "column": "todo",
+    "priority": "medium",
+    "labels": [
+      "design",
+      "frontend"
+    ],
+    "assignee": "biel",
+    "created_at": "2026-01-16",
+    "due_date": "2026-02-01",
+    "completed_at": null,
+    "position": 13
+  },
+  {
+    "id": 29,
+    "title": "Arreglar los mensajes de error",
+    "column": "doing",
+    "priority": "low",
+    "labels": [
+      "frontend"
+    ],
+    "assignee": null,
+    "created_at": "2026-02-15",
+    "due_date": "2026-03-04",
+    "completed_at": null,
+    "position": 4
+  },
+  {
+    "id": 30,
+    "title": "Preparar el formulario de registro",
+    "column": "doing",
+    "priority": "medium",
+    "labels": [
+      "backend",
+      "tests"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-05-04",
+    "due_date": "2026-05-16",
+    "completed_at": null,
+    "position": 5
+  },
+  {
+    "id": 31,
+    "title": "Documentar el menú móvil",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "bug",
+      "tests"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-02-16",
+    "due_date": "2026-03-14",
+    "completed_at": "2026-02-25",
+    "position": 13
+  },
+  {
+    "id": 32,
+    "title": "Implementar la carga de archivos",
+    "column": "todo",
+    "priority": "low",
+    "labels": [
+      "design"
+    ],
+    "assignee": null,
+    "created_at": "2026-04-23",
+    "due_date": "2026-04-29",
+    "completed_at": null,
+    "position": 14
+  },
+  {
+    "id": 33,
+    "title": "Arreglar la exportación a CSV",
+    "column": "done",
+    "priority": "low",
+    "labels": [
+      "docs"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-04-20",
+    "due_date": "2026-04-23",
+    "completed_at": "2026-05-08",
+    "position": 14
+  },
+  {
+    "id": 34,
+    "title": "Preparar el botón de guardar",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "backend",
+      "tests"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-02-21",
+    "due_date": "2026-03-05",
+    "completed_at": "2026-03-03",
+    "position": 15
+  },
+  {
+    "id": 35,
+    "title": "Mejorar el formulario de registro",
+    "column": "todo",
+    "priority": "medium",
+    "labels": [
+      "design"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-04-01",
+    "due_date": "2026-04-06",
+    "completed_at": null,
+    "position": 15
+  },
+  {
+    "id": 36,
+    "title": "Mejorar el filtro por etiquetas",
+    "column": "todo",
+    "priority": "low",
+    "labels": [
+      "backend",
+      "tests"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-01-24",
+    "due_date": "2026-02-13",
+    "completed_at": null,
+    "position": 16
+  },
+  {
+    "id": 37,
+    "title": "Diseñar el menú móvil",
+    "column": "doing",
+    "priority": "medium",
+    "labels": [
+      "docs"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-03-10",
+    "due_date": "2026-04-02",
+    "completed_at": null,
+    "position": 6
+  },
+  {
+    "id": 38,
+    "title": "Documentar la carga de archivos",
+    "column": "doing",
+    "priority": "high",
+    "labels": [
+      "bug",
+      "tests"
+    ],
+    "assignee": "ana",
+    "created_at": "2026-03-17",
+    "due_date": "2026-04-08",
+    "completed_at": null,
+    "position": 7
+  },
+  {
+    "id": 39,
+    "title": "Diseñar el calendario",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "frontend"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-03-18",
+    "due_date": "2026-03-25",
+    "completed_at": "2026-03-19",
+    "position": 16
+  },
+  {
+    "id": 40,
+    "title": "Implementar el inicio de sesión",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "bug"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-04-22",
+    "due_date": "2026-05-15",
+    "completed_at": "2026-05-11",
+    "position": 17
+  },
+  {
+    "id": 41,
+    "title": "Arreglar la búsqueda",
+    "column": "todo",
+    "priority": "high",
+    "labels": [
+      "backend",
+      "design"
+    ],
+    "assignee": "ana",
+    "created_at": "2026-03-25",
+    "due_date": "2026-03-28",
+    "completed_at": null,
+    "position": 17
+  },
+  {
+    "id": 42,
+    "title": "Revisar la copia de seguridad",
+    "column": "doing",
+    "priority": "low",
+    "labels": [
+      "docs"
+    ],
+    "assignee": "biel",
+    "created_at": "2026-03-03",
+    "due_date": "2026-03-08",
+    "completed_at": null,
+    "position": 8
+  },
+  {
+    "id": 43,
+    "title": "Preparar los comentarios",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "design"
+    ],
+    "assignee": "ana",
+    "created_at": "2026-02-12",
+    "due_date": "2026-03-01",
+    "completed_at": "2026-02-15",
+    "position": 18
+  },
+  {
+    "id": 44,
+    "title": "Revisar el modo oscuro",
+    "column": "doing",
+    "priority": "high",
+    "labels": [
+      "docs",
+      "tests"
+    ],
+    "assignee": null,
+    "created_at": "2026-01-29",
+    "due_date": "2026-02-16",
+    "completed_at": null,
+    "position": 9
+  },
+  {
+    "id": 45,
+    "title": "Mejorar los comentarios",
+    "column": "doing",
+    "priority": "medium",
+    "labels": [
+      "design",
+      "docs"
+    ],
+    "assignee": null,
+    "created_at": "2026-03-21",
+    "due_date": "2026-04-15",
+    "completed_at": null,
+    "position": 10
+  },
+  {
+    "id": 46,
+    "title": "Implementar el formulario de registro",
+    "column": "doing",
+    "priority": "low",
+    "labels": [
+      "tests"
+    ],
+    "assignee": null,
+    "created_at": "2026-01-14",
+    "due_date": "2026-01-27",
+    "completed_at": null,
+    "position": 11
+  },
+  {
+    "id": 47,
+    "title": "Revisar la página de ajustes",
+    "column": "doing",
+    "priority": "high",
+    "labels": [
+      "frontend"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-01-22",
+    "due_date": "2026-01-25",
+    "completed_at": null,
+    "position": 12
+  },
+  {
+    "id": 48,
+    "title": "Mejorar la búsqueda",
+    "column": "todo",
+    "priority": "medium",
+    "labels": [
+      "tests"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-04-20",
+    "due_date": "2026-05-08",
+    "completed_at": null,
+    "position": 18
+  },
+  {
+    "id": 49,
+    "title": "Implementar el menú móvil",
+    "column": "todo",
+    "priority": "medium",
+    "labels": [
+      "tests"
+    ],
+    "assignee": null,
+    "created_at": "2026-02-04",
+    "due_date": "2026-03-04",
+    "completed_at": null,
+    "position": 19
+  },
+  {
+    "id": 50,
+    "title": "Probar los mensajes de error",
+    "column": "done",
+    "priority": "high",
+    "labels": [
+      "design",
+      "frontend"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-02-01",
+    "due_date": "2026-02-17",
+    "completed_at": "2026-02-05",
+    "position": 19
+  },
+  {
+    "id": 51,
+    "title": "Implementar la copia de seguridad",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "docs"
+    ],
+    "assignee": null,
+    "created_at": "2026-04-15",
+    "due_date": "2026-04-20",
+    "completed_at": "2026-04-25",
+    "position": 20
+  },
+  {
+    "id": 52,
+    "title": "Preparar la exportación a CSV",
+    "column": "todo",
+    "priority": "medium",
+    "labels": [
+      "design",
+      "frontend"
+    ],
+    "assignee": "ana",
+    "created_at": "2026-02-20",
+    "due_date": "2026-03-02",
+    "completed_at": null,
+    "position": 20
+  },
+  {
+    "id": 53,
+    "title": "Documentar la exportación a CSV",
+    "column": "doing",
+    "priority": "medium",
+    "labels": [
+      "bug"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-04-20",
+    "due_date": "2026-05-09",
+    "completed_at": null,
+    "position": 13
+  },
+  {
+    "id": 54,
+    "title": "Preparar la pantalla de inicio",
+    "column": "done",
+    "priority": "medium",
+    "labels": [
+      "design",
+      "frontend"
+    ],
+    "assignee": "leo",
+    "created_at": "2026-05-05",
+    "due_date": "2026-05-22",
+    "completed_at": "2026-05-13",
+    "position": 21
+  },
+  {
+    "id": 55,
+    "title": "Implementar la barra lateral",
+    "column": "todo",
+    "priority": "low",
+    "labels": [
+      "bug"
+    ],
+    "assignee": "ana",
+    "created_at": "2026-02-18",
+    "due_date": "2026-03-02",
+    "completed_at": null,
+    "position": 21
+  },
+  {
+    "id": 56,
+    "title": "Preparar el inicio de sesión",
+    "column": "todo",
+    "priority": "medium",
+    "labels": [
+      "design"
+    ],
+    "assignee": "noa",
+    "created_at": "2026-01-10",
+    "due_date": "2026-01-20",
+    "completed_at": null,
+    "position": 22
+  },
+  {
+    "id": 57,
+    "title": "Preparar la carga de archivos",
+    "column": "todo",
+    "priority": "high",
+    "labels": [
+      "backend",
+      "docs"
+    ],
+    "assignee": "biel",
+    "created_at": "2026-02-23",
+    "due_date": "2026-03-13",
+    "completed_at": null,
+    "position": 23
+  },
+  {
+    "id": 58,
+    "title": "Diseñar el filtro por etiquetas",
+    "column": "done",
+    "priority": "high",
+    "labels": [
+      "design"
+    ],
+    "assignee": "biel",
+    "created_at": "2026-05-01",
+    "due_date": "2026-05-18",
+    "completed_at": "2026-05-14",
+    "position": 22
+  },
+  {
+    "id": 59,
+    "title": "Preparar la copia de seguridad",
+    "column": "todo",
+    "priority": "low",
+    "labels": [
+      "docs",
+      "tests"
+    ],
+    "assignee": "biel",
+    "created_at": "2026-01-23",
+    "due_date": "2026-02-08",
+    "completed_at": null,
+    "position": 24
+  },
+  {
+    "id": 60,
+    "title": "Arreglar el filtro por etiquetas",
+    "column": "todo",
+    "priority": "medium",
+    "labels": [
+      "backend"
+    ],
+    "assignee": null,
+    "created_at": "2026-04-25",
+    "due_date": "2026-05-16",
+    "completed_at": null,
+    "position": 25
+  }
+]
