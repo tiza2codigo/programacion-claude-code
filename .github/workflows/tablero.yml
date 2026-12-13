@@ -3,9 +3,9 @@ name: tablero
 on:
   push:
     branches: [main]
-    paths: ["tablero/**"]
+    paths: ["tablero/**", ".github/workflows/tablero.yml"]
   pull_request:
-    paths: ["tablero/**"]
+    paths: ["tablero/**", ".github/workflows/tablero.yml"]
 
 permissions:
   contents: read
@@ -28,8 +28,9 @@ jobs:
           enable-cache: true
           cache-dependency-glob: tablero/api/uv.lock
       - run: uv sync --locked
+      # Versión fijada en uv.lock, configuración en pyproject.toml
       - name: Lint (ruff)
-        run: uvx ruff check --select E4,E7,E9,F .
+        run: uv run ruff check .
       - name: Tests
         run: uv run pytest
 

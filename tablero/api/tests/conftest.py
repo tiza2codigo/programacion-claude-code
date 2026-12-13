@@ -8,10 +8,10 @@ import pytest
 _tmpdir = tempfile.TemporaryDirectory(prefix="tablero-tests-")
 os.environ["DATABASE_URL"] = f"sqlite:///{Path(_tmpdir.name) / 'test.db'}"
 
-from fastapi.testclient import TestClient  # noqa: E402
+from fastapi.testclient import TestClient
 
-from api import seed  # noqa: E402
-from api.main import app  # noqa: E402
+from api import seed
+from api.main import app
 
 PASSWORD = "cambiame123"
 

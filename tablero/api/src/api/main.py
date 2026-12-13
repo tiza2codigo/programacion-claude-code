@@ -1,7 +1,6 @@
 import threading
 from datetime import date
 from typing import Annotated
-
 from urllib.parse import urlsplit
 
 from fastapi import (

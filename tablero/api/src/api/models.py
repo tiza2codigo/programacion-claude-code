@@ -2,7 +2,8 @@ from datetime import UTC, date, datetime
 from typing import Annotated, Literal
 
 from pydantic import StringConstraints
-from sqlalchemy import JSON, Column as SAColumn
+from sqlalchemy import JSON
+from sqlalchemy import Column as SAColumn
 from sqlmodel import Field, SQLModel
 
 Status = Literal["todo", "doing", "done"]

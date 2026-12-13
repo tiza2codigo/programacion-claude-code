@@ -33,7 +33,9 @@ class Hub:
         for ws in list(self._sockets):
             try:
                 await ws.send_json(event)
-            except Exception:  # conexión cerrada a medias
+            # Conexión cerrada a medias. Se captura cualquier error a propósito:
+            # un socket roto no debe cortar el aviso al resto.
+            except Exception:  # noqa: BLE001
                 self.disconnect(ws)
 
 

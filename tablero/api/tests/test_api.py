@@ -6,7 +6,6 @@ from fastapi import WebSocketDisconnect
 
 from conftest import PASSWORD, login
 
-
 # --- Autenticación -----------------------------------------------------------
 
 
@@ -212,17 +211,18 @@ def _apply(state: dict, event: dict) -> None:
 
 
 def test_ws_sin_sesion_se_cierra_con_1008(client):
-    with client.websocket_connect("/ws") as ws:
-        with pytest.raises(WebSocketDisconnect) as exc:
-            ws.receive_json()
+    with client.websocket_connect("/ws") as ws, pytest.raises(WebSocketDisconnect) as exc:
+        ws.receive_json()
     assert exc.value.code == 1008
 
 
 def test_ws_con_origen_ajeno_se_rechaza(client, tokens):
     headers = {**tokens["leo"], "origin": "http://malicioso.example"}
-    with pytest.raises(WebSocketDisconnect) as exc:
-        with client.websocket_connect("/ws", headers=headers):
-            pass
+    with (
+        pytest.raises(WebSocketDisconnect) as exc,
+        client.websocket_connect("/ws", headers=headers),
+    ):
+        pass
     assert exc.value.code == 1008
 
 
@@ -276,7 +276,7 @@ def test_movimientos_simultaneos_gana_el_ultimo(client, tokens):
             targets = [c for c in columns if c != current]
             barrier = threading.Barrier(2)
 
-            def move(headers, column):
+            def move(headers, column, barrier=barrier):
                 barrier.wait()
                 r = client.patch(f"/tasks/{task['id']}", json={"column": column}, headers=headers)
                 return r.json()
