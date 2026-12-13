@@ -1,0 +1,30 @@
+[project]
+name = "api"
+version = "0.1.0"
+description = "API del tablero de tareas"
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "fastapi[standard]>=0.168.0",
+    "pwdlib[argon2]>=0.4.2",
+    "sqlmodel>=0.0.50",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Reglas: las de por defecto de la versión de ruff fijada en uv.lock.
+# Subir ruff (uv lock --upgrade-package ruff) puede traer reglas nuevas.
+[tool.ruff]
+target-version = "py314"
+src = ["src", "tests"]
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
