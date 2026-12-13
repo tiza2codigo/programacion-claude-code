@@ -1,0 +1,102 @@
+name: pages
+
+# Publica en GitHub Pages el sitio armado en _site/:
+#
+#   _site/              ← web-personal/ (raíz del sitio)
+#   _site/recetario/    ← (futuro) otra app en su subcarpeta
+#
+# En las pull requests solo se construye el sitio (para ver que se arma bien);
+# se publica únicamente con push a main.
+#
+# Requisito único en el repo: Settings → Pages → Source: «GitHub Actions».
+#
+# ── Cómo añadir otra app en una subcarpeta (p. ej. /recetario/) ─────────────
+# 1. Añade su carpeta a los dos filtros `paths` de abajo (push y pull_request),
+#    p. ej. "recetario/**", para que sus cambios también disparen el flujo.
+# 2. Si la app necesita compilarse, añade sus pasos (setup-node, npm ci,
+#    npm run build…) en el job `build`, antes de «Armar el sitio».
+#    Si es estática, no hace falta nada más.
+# 3. En «Armar el sitio», descomenta/adapta el bloque de recetario: copia su
+#    salida a _site/recetario/. Como se sirve bajo /<repo>/recetario/, usa
+#    rutas relativas o configura su base (en Vite: `base: "./"`).
+# 4. Añade el nombre de la subcarpeta a `reserved` en el paso «Comprobar que
+#    ninguna app pisa a otra»: falla si web-personal/ tiene algo con ese nombre.
+# ─────────────────────────────────────────────────────────────────────────────
+
+on:
+  push:
+    branches: [main]
+    paths: ["web-personal/**", ".github/workflows/pages.yml"]
+  pull_request:
+    paths: ["web-personal/**", ".github/workflows/pages.yml"]
+
+permissions:
+  contents: read
+
+# En main los despliegues se encolan (nunca se corta uno a medias);
+# en las PR, un push nuevo cancela la construcción anterior.
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    name: Construir el sitio
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Comprobar que ninguna app pisa a otra
+        run: |
+          # Subcarpetas reservadas para otras apps del sitio.
+          # Al añadir una app, añade aquí su nombre (p. ej. "recetario").
+          reserved=()
+          for dir in "${reserved[@]}"; do
+            if [ -e "web-personal/$dir" ]; then
+              echo "::error::web-personal/$dir choca con la app publicada en /$dir/"
+              exit 1
+            fi
+          done
+
+      # Cada app se copia a su sitio dentro de _site/. Las notas para agentes
+      # (CLAUDE.md) no se publican.
+      - name: Armar el sitio
+        run: |
+          mkdir -p _site
+
+          # Web personal → raíz del sitio
+          cp -R web-personal/. _site/
+
+          # Recetario → /recetario/ (ejemplo para cuando exista)
+          # mkdir -p _site/recetario
+          # cp -R recetario/dist/. _site/recetario/
+
+          find _site -name CLAUDE.md -delete
+
+      - name: Comprobar el sitio
+        run: |
+          test -f _site/index.html || { echo "::error::Falta _site/index.html"; exit 1; }
+          echo "Contenido de _site:"
+          find _site -type f | sort
+
+      - uses: actions/configure-pages@v5
+        if: github.event_name != 'pull_request'
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    name: Publicar en GitHub Pages
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
