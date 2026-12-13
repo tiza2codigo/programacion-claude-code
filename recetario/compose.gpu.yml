@@ -1,0 +1,11 @@
+# Ollama con GPU NVIDIA (D11). Necesita NVIDIA Container Toolkit en el servidor.
+#   docker compose -f docker-compose.yml -f compose.gpu.yml up -d
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

@@ -1,0 +1,16 @@
+# Contexto de la imagen web (apps/web/Dockerfile): solo hace falta el código de los clientes.
+**/node_modules
+**/dist
+**/coverage
+**/*.tsbuildinfo
+.git
+.claude
+.realrun
+.env
+.env.*
+services
+docs
+e2e
+scripts
+apps/mobile/*
+!apps/mobile/package.json

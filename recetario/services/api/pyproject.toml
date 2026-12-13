@@ -1,0 +1,31 @@
+[project]
+name = "recetario-api"
+version = "0.1.0"
+description = "API del servidor de casa de Recetario IA: catálogo, plan, compra y recetas con lo que hay."
+# La arquitectura fija Python 3.12; se admite 3.11 mientras no esté instalado en el equipo de desarrollo.
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.168.0",
+    "uvicorn>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+# La documentación está en español y usa la raya de los rangos (CA-09.2–09.4).
+ignore = ["RUF001", "RUF002", "RUF003"]

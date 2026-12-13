@@ -1,0 +1,215 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Recetario IA · vision",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/vision/health": {
+      "get": {
+        "tags": [
+          "vision"
+        ],
+        "summary": "Health",
+        "description": "Si Ollama responde y tiene el modelo configurado (CA-08.2).",
+        "operationId": "visionHealth",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VisionHealth"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/vision/detect": {
+      "post": {
+        "tags": [
+          "vision"
+        ],
+        "summary": "Detect",
+        "description": "Foto (campo `image`) → nombres que ve el modelo. La foto no se guarda (CA-09.5).",
+        "operationId": "detectIngredients",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "properties": {
+                  "image": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                },
+                "type": "object",
+                "required": [
+                  "image"
+                ]
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DetectResponse"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "`image_too_large`: la foto pasa del tamaño máximo.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VisionErrorResponse"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "`unsupported_image`: no es JPEG, PNG ni WebP.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VisionErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "`invalid_upload`: falta el campo `image` o el cuerpo no es multipart.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VisionErrorResponse"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "`bad_model_response`: el modelo no ha devuelto la lista de ingredientes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VisionErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "`ollama_down` u `no_model`: el servicio de visión no puede analizar fotos.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VisionErrorResponse"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "`vision_timeout`: Ollama no ha contestado a tiempo (CA-09.6).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VisionErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "DetectResponse": {
+        "properties": {
+          "names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Names"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "names"
+        ],
+        "title": "DetectResponse",
+        "description": "Nombres en bruto que ve el modelo, sin vacíos ni repetidos exactos."
+      },
+      "VisionErrorDetail": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "invalid_upload",
+              "unsupported_image",
+              "image_too_large",
+              "bad_model_response",
+              "ollama_down",
+              "no_model",
+              "vision_timeout"
+            ],
+            "title": "Code"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "code"
+        ],
+        "title": "VisionErrorDetail"
+      },
+      "VisionErrorResponse": {
+        "properties": {
+          "detail": {
+            "$ref": "#/components/schemas/VisionErrorDetail"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "detail"
+        ],
+        "title": "VisionErrorResponse"
+      },
+      "VisionHealth": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "no-model",
+              "ollama-down"
+            ],
+            "title": "Status"
+          },
+          "model": {
+            "type": "string",
+            "title": "Model"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "status",
+          "model"
+        ],
+        "title": "VisionHealth",
+        "description": "`ok`: Ollama responde y tiene el modelo; `no-model`: responde sin él; `ollama-down`: no\nresponde (CA-08.2)."
+      }
+    }
+  }
+}

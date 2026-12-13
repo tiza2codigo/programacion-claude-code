@@ -1,0 +1,7 @@
+# Expo
+.expo/
+expo-env.d.ts
+
+# Proyectos nativos generados con `expo prebuild` / `expo run:*`
+ios/
+android/

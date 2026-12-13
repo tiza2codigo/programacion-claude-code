@@ -1,0 +1,6065 @@
+[
+  {
+    "id": "r001",
+    "title": "Crema de guisante",
+    "servings": 2,
+    "time_minutes": 45,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pea",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade guisante troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 210
+  },
+  {
+    "id": "r002",
+    "title": "Pasta con calabacín",
+    "servings": 4,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 320,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "zucchini",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade calabacín, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 410
+  },
+  {
+    "id": "r003",
+    "title": "Bizcocho de calabaza",
+    "servings": 4,
+    "time_minutes": 65,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 3.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "pumpkin",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y calabaza, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 600
+  },
+  {
+    "id": "r004",
+    "title": "Ensalada de naranja",
+    "servings": 4,
+    "time_minutes": 22,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "orange",
+        "quantity": 3.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Lava y trocea la lechuga y el tomate y ponlos en un bol.",
+      "Añade naranja en trozos.",
+      "Aliña con aceite, vinagre y sal, mezcla y sirve enseguida."
+    ],
+    "calories_per_serving": 150
+  },
+  {
+    "id": "r005",
+    "title": "Ensalada de atún en conserva",
+    "servings": 4,
+    "time_minutes": 17,
+    "difficulty": "easy",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "quick",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tuna",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Lava y trocea la lechuga y el tomate y ponlos en un bol.",
+      "Añade atún en conserva en trozos.",
+      "Aliña con aceite, vinagre y sal, mezcla y sirve enseguida."
+    ],
+    "calories_per_serving": 160
+  },
+  {
+    "id": "r006",
+    "title": "Arroz con berenjena",
+    "servings": 2,
+    "time_minutes": 45,
+    "difficulty": "hard",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "eggplant",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade berenjena troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 410
+  },
+  {
+    "id": "r007",
+    "title": "Salteado de brócoli",
+    "servings": 4,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 2.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "broccoli",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade brócoli troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 270
+  },
+  {
+    "id": "r008",
+    "title": "Arroz con espinaca",
+    "servings": 2,
+    "time_minutes": 40,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "spinach",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade espinaca troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 400
+  },
+  {
+    "id": "r009",
+    "title": "Gachas de avena con canela",
+    "servings": 4,
+    "time_minutes": 10,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cinnamon",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con canela y un hilo de miel."
+    ],
+    "calories_per_serving": 170
+  },
+  {
+    "id": "r010",
+    "title": "Bizcocho de pera",
+    "servings": 2,
+    "time_minutes": 65,
+    "difficulty": "hard",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 1.5,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 60,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "pear",
+        "quantity": 0.5,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y pera, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 600
+  },
+  {
+    "id": "r011",
+    "title": "Gachas de avena con manzana",
+    "servings": 4,
+    "time_minutes": 10,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "apple",
+        "quantity": 1.5,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con manzana y un hilo de miel."
+    ],
+    "calories_per_serving": 210
+  },
+  {
+    "id": "r012",
+    "title": "Tostada de pimiento",
+    "servings": 2,
+    "time_minutes": 18,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca pimiento por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 210
+  },
+  {
+    "id": "r013",
+    "title": "Ensalada de jamón cocido",
+    "servings": 6,
+    "time_minutes": 37,
+    "difficulty": "easy",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "ham",
+        "quantity": 220,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Lava y trocea la lechuga y el tomate y ponlos en un bol.",
+      "Añade jamón cocido en trozos.",
+      "Aliña con aceite, vinagre y sal, mezcla y sirve enseguida."
+    ],
+    "calories_per_serving": 160
+  },
+  {
+    "id": "r014",
+    "title": "Bacalao al horno",
+    "servings": 4,
+    "time_minutes": 55,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper_black",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cod",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 grados.",
+      "Coloca bacalao en una bandeja con la patata en rodajas, el ajo laminado y el limón.",
+      "Aliña con aceite, sal y pimienta.",
+      "Hornea unos 35 minutos, dándole la vuelta a media cocción, y sirve."
+    ],
+    "calories_per_serving": 260
+  },
+  {
+    "id": "r015",
+    "title": "Pasta con atún en conserva",
+    "servings": 2,
+    "time_minutes": 35,
+    "difficulty": "easy",
+    "tags": [
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tuna",
+        "quantity": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade atún en conserva, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 450
+  },
+  {
+    "id": "r016",
+    "title": "Ensalada de garbanzo",
+    "servings": 4,
+    "time_minutes": 12,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free",
+      "quick",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chickpea",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Lava y trocea la lechuga y el tomate y ponlos en un bol.",
+      "Añade garbanzo en trozos.",
+      "Aliña con aceite, vinagre y sal, mezcla y sirve enseguida."
+    ],
+    "calories_per_serving": 380
+  },
+  {
+    "id": "r017",
+    "title": "Tostada de jamón cocido",
+    "servings": 4,
+    "time_minutes": 23,
+    "difficulty": "easy",
+    "tags": [
+      "lactose-free",
+      "quick",
+      "high-protein",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "ham",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca jamón cocido por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 230
+  },
+  {
+    "id": "r018",
+    "title": "Pasta con pollo",
+    "servings": 2,
+    "time_minutes": 45,
+    "difficulty": "medium",
+    "tags": [
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "chicken",
+        "quantity": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade pollo, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 600
+  },
+  {
+    "id": "r019",
+    "title": "Tortilla de pimiento",
+    "servings": 4,
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 4.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea pimiento en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r020",
+    "title": "Bizcocho de miel",
+    "servings": 6,
+    "time_minutes": 65,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 380,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 4.5,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 3.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 190,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y miel, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 600
+  },
+  {
+    "id": "r021",
+    "title": "Salteado de champiñón",
+    "servings": 4,
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 2.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "mushroom",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade champiñón troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 260
+  },
+  {
+    "id": "r022",
+    "title": "Salteado de pimiento",
+    "servings": 4,
+    "time_minutes": 35,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 2.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pepper",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade pimiento troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 260
+  },
+  {
+    "id": "r023",
+    "title": "Salteado de ternera",
+    "servings": 6,
+    "time_minutes": 45,
+    "difficulty": "medium",
+    "tags": [
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 3.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 110,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "beef",
+        "quantity": 750,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade ternera troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 500
+  },
+  {
+    "id": "r024",
+    "title": "Arroz con gamba",
+    "servings": 6,
+    "time_minutes": 40,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 450,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 1200,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "shrimp",
+        "quantity": 600,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade gamba troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 480
+  },
+  {
+    "id": "r025",
+    "title": "Bizcocho de yogur natural",
+    "servings": 4,
+    "time_minutes": 65,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 3.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "yogurt",
+        "quantity": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y yogur natural, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 600
+  },
+  {
+    "id": "r026",
+    "title": "Arroz con pimiento",
+    "servings": 4,
+    "time_minutes": 45,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade pimiento troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 410
+  },
+  {
+    "id": "r027",
+    "title": "Arroz con zanahoria",
+    "servings": 4,
+    "time_minutes": 40,
+    "difficulty": "hard",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade zanahoria troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 420
+  },
+  {
+    "id": "r028",
+    "title": "Coliflor al horno",
+    "servings": 4,
+    "time_minutes": 50,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper_black",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cauliflower",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 grados.",
+      "Coloca coliflor en una bandeja con la patata en rodajas, el ajo laminado y el limón.",
+      "Aliña con aceite, sal y pimienta.",
+      "Hornea unos 35 minutos, dándole la vuelta a media cocción, y sirve."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r029",
+    "title": "Arroz con pavo",
+    "servings": 4,
+    "time_minutes": 55,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "turkey",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade pavo troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 550
+  },
+  {
+    "id": "r030",
+    "title": "Tortilla de atún en conserva",
+    "servings": 6,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "quick",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 6.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tuna",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea atún en conserva en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 220
+  },
+  {
+    "id": "r031",
+    "title": "Arroz con calabaza",
+    "servings": 4,
+    "time_minutes": 40,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pumpkin",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade calabaza troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 420
+  },
+  {
+    "id": "r032",
+    "title": "Arroz con cerdo",
+    "servings": 4,
+    "time_minutes": 50,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pork",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade cerdo troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 680
+  },
+  {
+    "id": "r033",
+    "title": "Ensalada de aguacate",
+    "servings": 4,
+    "time_minutes": 12,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "avocado",
+        "quantity": 2.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Lava y trocea la lechuga y el tomate y ponlos en un bol.",
+      "Añade aguacate en trozos.",
+      "Aliña con aceite, vinagre y sal, mezcla y sirve enseguida."
+    ],
+    "calories_per_serving": 230
+  },
+  {
+    "id": "r034",
+    "title": "Guiso de pollo",
+    "servings": 6,
+    "time_minutes": 80,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 450,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 960,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "chicken",
+        "quantity": 750,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade pollo, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 390
+  },
+  {
+    "id": "r035",
+    "title": "Crema de puerro",
+    "servings": 4,
+    "time_minutes": 40,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "leek",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade puerro troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r036",
+    "title": "Ensalada de zanahoria",
+    "servings": 4,
+    "time_minutes": 22,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Lava y trocea la lechuga y el tomate y ponlos en un bol.",
+      "Añade zanahoria en trozos.",
+      "Aliña con aceite, vinagre y sal, mezcla y sirve enseguida."
+    ],
+    "calories_per_serving": 140
+  },
+  {
+    "id": "r037",
+    "title": "Pasta con pimiento",
+    "servings": 4,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 320,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pepper",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade pimiento, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 420
+  },
+  {
+    "id": "r038",
+    "title": "Zanahoria al horno",
+    "servings": 4,
+    "time_minutes": 50,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper_black",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 grados.",
+      "Coloca zanahoria en una bandeja con la patata en rodajas, el ajo laminado y el limón.",
+      "Aliña con aceite, sal y pimienta.",
+      "Hornea unos 35 minutos, dándole la vuelta a media cocción, y sirve."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r039",
+    "title": "Salteado de coliflor",
+    "servings": 6,
+    "time_minutes": 30,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 3.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 110,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cauliflower",
+        "quantity": 750,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade coliflor troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 270
+  },
+  {
+    "id": "r040",
+    "title": "Tostada de queso",
+    "servings": 2,
+    "time_minutes": 13,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca queso por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 280
+  },
+  {
+    "id": "r041",
+    "title": "Tostada de aguacate",
+    "servings": 2,
+    "time_minutes": 8,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "avocado",
+        "quantity": 1.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca aguacate por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 310
+  },
+  {
+    "id": "r042",
+    "title": "Ensalada de huevo",
+    "servings": 2,
+    "time_minutes": 22,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "lactose-free",
+      "quick",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "quantity": 0.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 2.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Lava y trocea la lechuga y el tomate y ponlos en un bol.",
+      "Añade huevo en trozos.",
+      "Aliña con aceite, vinagre y sal, mezcla y sirve enseguida."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r043",
+    "title": "Gachas de avena con pera",
+    "servings": 4,
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pear",
+        "quantity": 1.5,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con pera y un hilo de miel."
+    ],
+    "calories_per_serving": 210
+  },
+  {
+    "id": "r044",
+    "title": "Pasta con berenjena",
+    "servings": 4,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 320,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "eggplant",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade berenjena, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 420
+  },
+  {
+    "id": "r045",
+    "title": "Crema de tomate",
+    "servings": 2,
+    "time_minutes": 35,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade tomate troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 160
+  },
+  {
+    "id": "r046",
+    "title": "Pollo al horno",
+    "servings": 4,
+    "time_minutes": 65,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper_black",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "chicken",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 grados.",
+      "Coloca pollo en una bandeja con la patata en rodajas, el ajo laminado y el limón.",
+      "Aliña con aceite, sal y pimienta.",
+      "Hornea unos 35 minutos, dándole la vuelta a media cocción, y sirve."
+    ],
+    "calories_per_serving": 360
+  },
+  {
+    "id": "r047",
+    "title": "Salteado de calabacín",
+    "servings": 4,
+    "time_minutes": 25,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 2.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "zucchini",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade calabacín troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 260
+  },
+  {
+    "id": "r048",
+    "title": "Tostada de tomate",
+    "servings": 4,
+    "time_minutes": 8,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca tomate por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 200
+  },
+  {
+    "id": "r049",
+    "title": "Pasta con gamba",
+    "servings": 6,
+    "time_minutes": 30,
+    "difficulty": "easy",
+    "tags": [
+      "lactose-free",
+      "quick",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 480,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 3.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "shrimp",
+        "quantity": 600,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade gamba, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 490
+  },
+  {
+    "id": "r050",
+    "title": "Tortilla de calabacín",
+    "servings": 4,
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 4.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "zucchini",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea calabacín en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r051",
+    "title": "Guiso de bacalao",
+    "servings": 4,
+    "time_minutes": 65,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 640,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cod",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade bacalao, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 290
+  },
+  {
+    "id": "r052",
+    "title": "Tostada de pera",
+    "servings": 2,
+    "time_minutes": 8,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pear",
+        "quantity": 1.5,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca pera por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 270
+  },
+  {
+    "id": "r053",
+    "title": "Gachas de avena con cacao en polvo",
+    "servings": 4,
+    "time_minutes": 10,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cocoa",
+        "quantity": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con cacao en polvo y un hilo de miel."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r054",
+    "title": "Guiso de berenjena",
+    "servings": 2,
+    "time_minutes": 70,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 320,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "eggplant",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade berenjena, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 210
+  },
+  {
+    "id": "r055",
+    "title": "Guiso de ternera",
+    "servings": 4,
+    "time_minutes": 75,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 640,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "beef",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade ternera, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 450
+  },
+  {
+    "id": "r056",
+    "title": "Salteado de cerdo",
+    "servings": 2,
+    "time_minutes": 40,
+    "difficulty": "easy",
+    "tags": [
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pork",
+        "quantity": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade cerdo troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 540
+  },
+  {
+    "id": "r057",
+    "title": "Tostada de salmón",
+    "servings": 2,
+    "time_minutes": 8,
+    "difficulty": "medium",
+    "tags": [
+      "lactose-free",
+      "quick",
+      "high-protein",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salmon",
+        "quantity": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca salmón por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 450
+  },
+  {
+    "id": "r058",
+    "title": "Pavo al horno",
+    "servings": 4,
+    "time_minutes": 70,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper_black",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "turkey",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 grados.",
+      "Coloca pavo en una bandeja con la patata en rodajas, el ajo laminado y el limón.",
+      "Aliña con aceite, sal y pimienta.",
+      "Hornea unos 35 minutos, dándole la vuelta a media cocción, y sirve."
+    ],
+    "calories_per_serving": 320
+  },
+  {
+    "id": "r059",
+    "title": "Salteado de zanahoria",
+    "servings": 2,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade zanahoria troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 270
+  },
+  {
+    "id": "r060",
+    "title": "Guiso de pavo",
+    "servings": 4,
+    "time_minutes": 75,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 640,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "turkey",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade pavo, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 350
+  },
+  {
+    "id": "r061",
+    "title": "Arroz con guisante",
+    "servings": 4,
+    "time_minutes": 35,
+    "difficulty": "hard",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pea",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade guisante troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 440
+  },
+  {
+    "id": "r062",
+    "title": "Ensalada de pera",
+    "servings": 6,
+    "time_minutes": 22,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pear",
+        "quantity": 4.5,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Lava y trocea la lechuga y el tomate y ponlos en un bol.",
+      "Añade pera en trozos.",
+      "Aliña con aceite, vinagre y sal, mezcla y sirve enseguida."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r063",
+    "title": "Gachas de avena con fresa",
+    "servings": 4,
+    "time_minutes": 10,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "strawberry",
+        "quantity": 120,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con fresa y un hilo de miel."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r064",
+    "title": "Tostada de champiñón",
+    "servings": 4,
+    "time_minutes": 13,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "mushroom",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca champiñón por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r065",
+    "title": "Bizcocho de naranja",
+    "servings": 4,
+    "time_minutes": 65,
+    "difficulty": "hard",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 3.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "orange",
+        "quantity": 1.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y naranja, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 600
+  },
+  {
+    "id": "r066",
+    "title": "Guiso de alubia blanca",
+    "servings": 4,
+    "time_minutes": 70,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 640,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "white_bean",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade alubia blanca, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 440
+  },
+  {
+    "id": "r067",
+    "title": "Brócoli al horno",
+    "servings": 4,
+    "time_minutes": 55,
+    "difficulty": "hard",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper_black",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "broccoli",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 grados.",
+      "Coloca brócoli en una bandeja con la patata en rodajas, el ajo laminado y el limón.",
+      "Aliña con aceite, sal y pimienta.",
+      "Hornea unos 35 minutos, dándole la vuelta a media cocción, y sirve."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r068",
+    "title": "Bizcocho de almendra",
+    "servings": 2,
+    "time_minutes": 60,
+    "difficulty": "hard",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 1.5,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 60,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "almond",
+        "quantity": 10,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y almendra, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 610
+  },
+  {
+    "id": "r069",
+    "title": "Guiso de garbanzo",
+    "servings": 6,
+    "time_minutes": 65,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 450,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 960,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "chickpea",
+        "quantity": 450,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade garbanzo, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 460
+  },
+  {
+    "id": "r070",
+    "title": "Tortilla de espinaca",
+    "servings": 2,
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "spinach",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea espinaca en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r071",
+    "title": "Salteado de pollo",
+    "servings": 2,
+    "time_minutes": 50,
+    "difficulty": "medium",
+    "tags": [
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "chicken",
+        "quantity": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade pollo troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 450
+  },
+  {
+    "id": "r072",
+    "title": "Tortilla de jamón cocido",
+    "servings": 4,
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 4.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "ham",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea jamón cocido en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 220
+  },
+  {
+    "id": "r073",
+    "title": "Tortilla de calabaza",
+    "servings": 4,
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 4.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pumpkin",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea calabaza en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r074",
+    "title": "Crema de pimiento",
+    "servings": 4,
+    "time_minutes": 45,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade pimiento troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 170
+  },
+  {
+    "id": "r075",
+    "title": "Crema de berenjena",
+    "servings": 4,
+    "time_minutes": 35,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "eggplant",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade berenjena troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 170
+  },
+  {
+    "id": "r076",
+    "title": "Pasta con espinaca",
+    "servings": 4,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 320,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "spinach",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade espinaca, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 410
+  },
+  {
+    "id": "r077",
+    "title": "Crema de calabacín",
+    "servings": 2,
+    "time_minutes": 40,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "zucchini",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade calabacín troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 160
+  },
+  {
+    "id": "r078",
+    "title": "Tostada de espinaca",
+    "servings": 4,
+    "time_minutes": 8,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "spinach",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca espinaca por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r079",
+    "title": "Arroz con bacalao",
+    "servings": 4,
+    "time_minutes": 45,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cod",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade bacalao troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 490
+  },
+  {
+    "id": "r080",
+    "title": "Tortilla de brócoli",
+    "servings": 4,
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 4.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "broccoli",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea brócoli en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 200
+  },
+  {
+    "id": "r081",
+    "title": "Bizcocho de cacao en polvo",
+    "servings": 2,
+    "time_minutes": 55,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 1.5,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 60,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cocoa",
+        "quantity": 10,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y cacao en polvo, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 590
+  },
+  {
+    "id": "r082",
+    "title": "Crema de zanahoria",
+    "servings": 4,
+    "time_minutes": 35,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade zanahoria troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r083",
+    "title": "Guiso de champiñón",
+    "servings": 4,
+    "time_minutes": 70,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 640,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "mushroom",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade champiñón, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 200
+  },
+  {
+    "id": "r084",
+    "title": "Gachas de avena con plátano",
+    "servings": 2,
+    "time_minutes": 10,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 10,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "banana",
+        "quantity": 1.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con plátano y un hilo de miel."
+    ],
+    "calories_per_serving": 230
+  },
+  {
+    "id": "r085",
+    "title": "Pasta con salmón",
+    "servings": 4,
+    "time_minutes": 35,
+    "difficulty": "easy",
+    "tags": [
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 320,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salmon",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade salmón, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 650
+  },
+  {
+    "id": "r086",
+    "title": "Crema de espinaca",
+    "servings": 2,
+    "time_minutes": 45,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "spinach",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade espinaca troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 160
+  },
+  {
+    "id": "r087",
+    "title": "Pasta con brócoli",
+    "servings": 2,
+    "time_minutes": 30,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "broccoli",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade brócoli, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 430
+  },
+  {
+    "id": "r088",
+    "title": "Gachas de avena con almendra",
+    "servings": 4,
+    "time_minutes": 10,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "almond",
+        "quantity": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con almendra y un hilo de miel."
+    ],
+    "calories_per_serving": 200
+  },
+  {
+    "id": "r089",
+    "title": "Guiso de cerdo",
+    "servings": 4,
+    "time_minutes": 80,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 640,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "pork",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade cerdo, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 480
+  },
+  {
+    "id": "r090",
+    "title": "Tortilla de patata",
+    "servings": 6,
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 6.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 750,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea patata en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 260
+  },
+  {
+    "id": "r091",
+    "title": "Crema de coliflor",
+    "servings": 4,
+    "time_minutes": 45,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cauliflower",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade coliflor troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r092",
+    "title": "Crema de brócoli",
+    "servings": 4,
+    "time_minutes": 45,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "broccoli",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade brócoli troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r093",
+    "title": "Ensalada de manzana",
+    "servings": 4,
+    "time_minutes": 17,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "lettuce",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vinegar",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "apple",
+        "quantity": 3.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Lava y trocea la lechuga y el tomate y ponlos en un bol.",
+      "Añade manzana en trozos.",
+      "Aliña con aceite, vinagre y sal, mezcla y sirve enseguida."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r094",
+    "title": "Tortilla de champiñón",
+    "servings": 6,
+    "time_minutes": 30,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 6.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "mushroom",
+        "quantity": 450,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea champiñón en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r095",
+    "title": "Gachas de avena con melocotón",
+    "servings": 4,
+    "time_minutes": 10,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "peach",
+        "quantity": 1.5,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con melocotón y un hilo de miel."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r096",
+    "title": "Crema de champiñón",
+    "servings": 4,
+    "time_minutes": 45,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "mushroom",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade champiñón troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 160
+  },
+  {
+    "id": "r097",
+    "title": "Salteado de tofu",
+    "servings": 4,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 2.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tofu",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade tofu troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 300
+  },
+  {
+    "id": "r098",
+    "title": "Tostada de huevo",
+    "servings": 2,
+    "time_minutes": 8,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "lactose-free",
+      "quick",
+      "high-protein",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bread",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 2.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Tuesta el pan y rocíalo con un poco de aceite.",
+      "Coloca huevo por encima.",
+      "Sazona con sal y sirve al momento."
+    ],
+    "calories_per_serving": 260
+  },
+  {
+    "id": "r099",
+    "title": "Salteado de gamba",
+    "servings": 4,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "lactose-free",
+      "quick",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 2.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "shrimp",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade gamba troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 340
+  },
+  {
+    "id": "r100",
+    "title": "Pasta con champiñón",
+    "servings": 4,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 320,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "mushroom",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade champiñón, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 410
+  },
+  {
+    "id": "r101",
+    "title": "Tortilla de berenjena",
+    "servings": 2,
+    "time_minutes": 25,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "eggplant",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea berenjena en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r102",
+    "title": "Arroz con pollo",
+    "servings": 2,
+    "time_minutes": 50,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "chicken",
+        "quantity": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade pollo troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 590
+  },
+  {
+    "id": "r103",
+    "title": "Crema de calabaza",
+    "servings": 4,
+    "time_minutes": 45,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "onion",
+        "quantity": 75,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pumpkin",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y la patata y sofríelas en una olla con el aceite.",
+      "Añade calabaza troceado y rehoga dos minutos.",
+      "Cubre con el caldo y cuece unos 20 minutos.",
+      "Tritura hasta que quede fina, rectifica de sal y sirve caliente."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r104",
+    "title": "Arroz con champiñón",
+    "servings": 4,
+    "time_minutes": 40,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rice",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "mushroom",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pica la cebolla y sofríela en una cazuela con el aceite.",
+      "Añade champiñón troceado y rehógalo unos minutos.",
+      "Incorpora el arroz, remueve un minuto y cubre con el caldo caliente.",
+      "Cuece a fuego medio unos 18 minutos y deja reposar 5 antes de servir."
+    ],
+    "calories_per_serving": 400
+  },
+  {
+    "id": "r105",
+    "title": "Pasta con jamón cocido",
+    "servings": 4,
+    "time_minutes": 45,
+    "difficulty": "easy",
+    "tags": [
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 320,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "ham",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade jamón cocido, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 450
+  },
+  {
+    "id": "r106",
+    "title": "Calabaza al horno",
+    "servings": 4,
+    "time_minutes": 50,
+    "difficulty": "hard",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper_black",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pumpkin",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 grados.",
+      "Coloca calabaza en una bandeja con la patata en rodajas, el ajo laminado y el limón.",
+      "Aliña con aceite, sal y pimienta.",
+      "Hornea unos 35 minutos, dándole la vuelta a media cocción, y sirve."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r107",
+    "title": "Pasta con tomate",
+    "servings": 2,
+    "time_minutes": 30,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "lactose-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pasta",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "tomato_sauce",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tomato",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pon a hervir agua con sal y cuece la pasta según el envase.",
+      "Pica el ajo y sofríelo en una sartén con el aceite.",
+      "Añade tomate, salpimienta y cocina hasta que esté en su punto.",
+      "Incorpora el tomate frito, mezcla con la pasta escurrida y sirve caliente."
+    ],
+    "calories_per_serving": 410
+  },
+  {
+    "id": "r108",
+    "title": "Gachas de avena con yogur natural",
+    "servings": 4,
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "yogurt",
+        "quantity": 120,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con yogur natural y un hilo de miel."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r109",
+    "title": "Tortilla de queso",
+    "servings": 6,
+    "time_minutes": 20,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "gluten-free",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "egg",
+        "quantity": 6.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "cheese",
+        "quantity": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Saltea queso en una sartén con un poco de aceite hasta que se ablande.",
+      "Bate los huevos con sal y mézclalos con el salteado.",
+      "Cuaja la tortilla a fuego medio y dale la vuelta con ayuda de un plato.",
+      "Cocínala un minuto más por el otro lado y sirve."
+    ],
+    "calories_per_serving": 250
+  },
+  {
+    "id": "r110",
+    "title": "Berenjena al horno",
+    "servings": 4,
+    "time_minutes": 50,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper_black",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "eggplant",
+        "quantity": 400,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 grados.",
+      "Coloca berenjena en una bandeja con la patata en rodajas, el ajo laminado y el limón.",
+      "Aliña con aceite, sal y pimienta.",
+      "Hornea unos 35 minutos, dándole la vuelta a media cocción, y sirve."
+    ],
+    "calories_per_serving": 180
+  },
+  {
+    "id": "r111",
+    "title": "Gachas de avena con naranja",
+    "servings": 6,
+    "time_minutes": 15,
+    "difficulty": "easy",
+    "tags": [
+      "vegetarian",
+      "quick",
+      "breakfast"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "oats",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "honey",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "orange",
+        "quantity": 2.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Calienta la leche en un cazo y añade la avena.",
+      "Cocina a fuego suave, removiendo, unos 5 minutos.",
+      "Sirve con naranja y un hilo de miel."
+    ],
+    "calories_per_serving": 190
+  },
+  {
+    "id": "r112",
+    "title": "Bizcocho de limón",
+    "servings": 6,
+    "time_minutes": 60,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 380,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 4.5,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 3.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 190,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y limón, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 590
+  },
+  {
+    "id": "r113",
+    "title": "Guiso de lenteja",
+    "servings": 4,
+    "time_minutes": 60,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 640,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lentil",
+        "quantity": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade lenteja, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 450
+  },
+  {
+    "id": "r114",
+    "title": "Bizcocho de manzana",
+    "servings": 6,
+    "time_minutes": 60,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 380,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 4.5,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 3.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 190,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "apple",
+        "quantity": 2.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y manzana, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 620
+  },
+  {
+    "id": "r115",
+    "title": "Bizcocho de plátano",
+    "servings": 4,
+    "time_minutes": 55,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 3.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "banana",
+        "quantity": 1.0,
+        "unit": "unit"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y plátano, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 610
+  },
+  {
+    "id": "r116",
+    "title": "Salteado de pavo",
+    "servings": 6,
+    "time_minutes": 40,
+    "difficulty": "easy",
+    "tags": [
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "soy_sauce",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 4.5,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 3.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 110,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rice",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "turkey",
+        "quantity": 750,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Cuece el arroz y resérvalo caliente.",
+      "Saltea el ajo y la cebolla a fuego fuerte con el aceite.",
+      "Añade pavo troceado y saltea hasta que se dore.",
+      "Termina con la salsa de soja y sirve sobre el arroz."
+    ],
+    "calories_per_serving": 400
+  },
+  {
+    "id": "r117",
+    "title": "Bizcocho de canela",
+    "servings": 6,
+    "time_minutes": 55,
+    "difficulty": "hard",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 380,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 4.5,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 3.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 190,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cinnamon",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y canela, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 590
+  },
+  {
+    "id": "r118",
+    "title": "Guiso de calabaza",
+    "servings": 4,
+    "time_minutes": 65,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free",
+      "lactose-free"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "onion",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "paprika",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "vegetable_stock",
+        "quantity": 640,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "pumpkin",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Sofríe la cebolla y la zanahoria en una cazuela con el aceite.",
+      "Añade calabaza, el pimentón y rehoga un minuto.",
+      "Agrega la patata troceada y el caldo, y cuece tapado a fuego suave.",
+      "Deja que espese unos 40 minutos, rectifica de sal y sirve."
+    ],
+    "calories_per_serving": 220
+  },
+  {
+    "id": "r119",
+    "title": "Salmón al horno",
+    "servings": 4,
+    "time_minutes": 50,
+    "difficulty": "medium",
+    "tags": [
+      "gluten-free",
+      "lactose-free",
+      "high-protein"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "olive_oil",
+        "quantity": 3.0,
+        "unit": "tbsp"
+      },
+      {
+        "ingredient_id": "garlic",
+        "quantity": 2.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "lemon",
+        "quantity": 1.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "salt",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "pepper_black",
+        "quantity": 1.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "potato",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salmon",
+        "quantity": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 200 grados.",
+      "Coloca salmón en una bandeja con la patata en rodajas, el ajo laminado y el limón.",
+      "Aliña con aceite, sal y pimienta.",
+      "Hornea unos 35 minutos, dándole la vuelta a media cocción, y sirve."
+    ],
+    "calories_per_serving": 420
+  },
+  {
+    "id": "r120",
+    "title": "Bizcocho de zanahoria",
+    "servings": 4,
+    "time_minutes": 60,
+    "difficulty": "medium",
+    "tags": [
+      "vegetarian",
+      "dessert"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "flour",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sugar",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "egg",
+        "quantity": 3.0,
+        "unit": "unit"
+      },
+      {
+        "ingredient_id": "butter",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "baking_powder",
+        "quantity": 2.0,
+        "unit": "tsp"
+      },
+      {
+        "ingredient_id": "milk",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "carrot",
+        "quantity": 120,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Precalienta el horno a 180 grados y engrasa un molde.",
+      "Bate los huevos con el azúcar y añade la mantequilla derretida y la leche.",
+      "Incorpora la harina con la levadura y zanahoria, y mezcla sin batir de más.",
+      "Hornea unos 40 minutos y deja enfriar antes de desmoldar."
+    ],
+    "calories_per_serving": 600
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "week_start": "2026-01-05",
+  "servings": 2,
+  "days": [
+    {
+      "day": "monday",
+      "lunch": "r008",
+      "dinner": "r096"
+    },
+    {
+      "day": "tuesday",
+      "lunch": "r054",
+      "dinner": "r034"
+    },
+    {
+      "day": "wednesday",
+      "lunch": "r093",
+      "dinner": "r083"
+    },
+    {
+      "day": "thursday",
+      "lunch": "r067",
+      "dinner": "r051"
+    },
+    {
+      "day": "friday",
+      "lunch": "r090",
+      "dinner": "r107"
+    },
+    {
+      "day": "saturday",
+      "lunch": "r055",
+      "dinner": "r013"
+    },
+    {
+      "day": "sunday",
+      "lunch": "r082",
+      "dinner": "r044"
+    }
+  ]
+}

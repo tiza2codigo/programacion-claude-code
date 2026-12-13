@@ -1,0 +1,167 @@
+# Servidor de casa de Recetario IA (D18). Se arranca con:
+#
+#   docker compose up -d
+#
+# y se abre en http://localhost:8080. Instalación y opciones: docs/INSTALLATION.md.
+#
+# - Solo proxy publica un puerto (D14).
+# - ollama está solo en la red interna `ollama`, sin puertos y sin salida; solo vision habla con
+#   él (D11, RNF-5).
+# - api no depende de vision: si la visión se cae, el resto sigue (D10, RNF-3).
+# - data/ se monta en solo lectura y el catálogo se reconstruye desde ahí (D4, R1).
+#
+# Variables (en un .env junto a este fichero; ver .env.example):
+#   RECETARIO_PORT      puerto de la red de casa (8080)
+#   VISION_MODEL        modelo de visión de Ollama (qwen3-vl:2b-instruct)
+#   OLLAMA_MODELS_DIR   dónde están los modelos: un volumen con nombre (ollama-models, por
+#                       defecto) o una carpeta del servidor, como /usr/share/ollama/.ollama/models
+#   OLLAMA_MODELS_MODE  rw (por defecto) u ro si esa carpeta es de solo lectura
+
+name: recetario
+
+services:
+  proxy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    read_only: true
+    # Caddy no guarda nada (sin HTTPS ni configuración persistente); así no quedan volúmenes
+    # anónimos para /data y /config.
+    tmpfs:
+      - /data
+      - /config
+    ports:
+      - "${RECETARIO_PORT:-8080}:8080"
+    volumes:
+      - ./infra/Caddyfile:/etc/caddy/Caddyfile:ro
+    networks:
+      - app
+    depends_on:
+      web:
+        condition: service_healthy
+      api:
+        condition: service_healthy
+      # Sin esperar a que esté sana: con la visión caída, el resto funciona (RNF-3).
+      vision:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    image: recetario/web:local
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /data
+      - /config
+    networks:
+      - app
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  api:
+    build: services/api
+    image: recetario/api:local
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    environment:
+      RECETARIO_DATA_DIR: /data
+      RECETARIO_DB_PATH: /var/lib/recetario/recetario.db
+    volumes:
+      - ./data:/data:ro
+      - api-db:/var/lib/recetario
+    networks:
+      - app
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  vision:
+    build: services/vision
+    image: recetario/vision:local
+    restart: unless-stopped
+    # Sin ningún sitio donde escribir: la foto solo existe en memoria (D12, CA-09.5).
+    read_only: true
+    environment:
+      OLLAMA_URL: http://ollama:11434
+      VISION_MODEL: ${VISION_MODEL:-qwen3-vl:2b-instruct}
+    networks:
+      - app
+      - ollama
+    depends_on:
+      ollama:
+        condition: service_started
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/vision/health', timeout=8)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 10s
+
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    environment:
+      # Los modelos pueden venir de una carpeta de solo lectura: no se borra nada al arrancar.
+      OLLAMA_NOPRUNE: "1"
+    volumes:
+      - ${OLLAMA_MODELS_DIR:-ollama-models}:/root/.ollama/models:${OLLAMA_MODELS_MODE:-rw}
+    networks:
+      - ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 20s
+
+  # Descarga el modelo de visión en el volumen de modelos. Es lo único con salida a Internet y no
+  # arranca con `up`; se lanza a mano una vez (docs/INSTALLATION.md):
+  #   docker compose --profile setup run --rm ollama-pull
+  ollama-pull:
+    image: ollama/ollama:latest
+    profiles:
+      - setup
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >-
+        ollama serve >/dev/null 2>&1 &
+        until ollama list >/dev/null 2>&1; do sleep 1; done;
+        ollama pull "$$VISION_MODEL"
+    environment:
+      VISION_MODEL: ${VISION_MODEL:-qwen3-vl:2b-instruct}
+    volumes:
+      - ${OLLAMA_MODELS_DIR:-ollama-models}:/root/.ollama/models
+    networks:
+      - model-download
+
+networks:
+  app: {}
+  ollama:
+    internal: true
+  model-download: {}
+
+volumes:
+  api-db: {}
+  ollama-models: {}

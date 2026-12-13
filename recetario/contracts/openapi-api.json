@@ -1,0 +1,1932 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Recetario IA · api",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/api/recipes": {
+      "get": {
+        "tags": [
+          "recipes"
+        ],
+        "summary": "List Recipes",
+        "description": "Catálogo filtrado (CA-01, CA-12.1, CA-12.3).",
+        "operationId": "listRecipes",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Texto del título (CA-01.2).",
+              "title": "Q"
+            },
+            "description": "Texto del título (CA-01.2)."
+          },
+          {
+            "name": "tags",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "vegetarian",
+                  "vegan",
+                  "gluten-free",
+                  "lactose-free",
+                  "quick",
+                  "high-protein",
+                  "breakfast",
+                  "dessert"
+                ],
+                "type": "string"
+              },
+              "description": "Todas deben cumplirse (CA-01.3).",
+              "default": [],
+              "title": "Tags"
+            },
+            "description": "Todas deben cumplirse (CA-01.3)."
+          },
+          {
+            "name": "max_minutes",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Max Minutes"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecipeList"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/recipes/{recipe_id}": {
+      "get": {
+        "tags": [
+          "recipes"
+        ],
+        "summary": "Get Recipe",
+        "description": "Receta escalada, con básicos y ausentes marcados (CA-02, CA-11.7).",
+        "operationId": "getRecipe",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Recipe Id"
+            }
+          },
+          {
+            "name": "servings",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Por defecto, las de la receta.",
+              "title": "Servings"
+            },
+            "description": "Por defecto, las de la receta."
+          },
+          {
+            "name": "fridge",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Ids de la nevera (CA-11.7).",
+              "default": [],
+              "title": "Fridge"
+            },
+            "description": "Ids de la nevera (CA-11.7)."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecipeDetail"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "`recipe_not_found`: la receta no existe.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ingredients": {
+      "get": {
+        "tags": [
+          "ingredients"
+        ],
+        "summary": "List Ingredients",
+        "description": "Autocompletar ingredientes del catálogo (CA-10.2).",
+        "operationId": "listIngredients",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Parte del nombre (CA-10.2).",
+              "title": "Q"
+            },
+            "description": "Parte del nombre (CA-10.2)."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IngredientList"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ingredients/resolve": {
+      "post": {
+        "tags": [
+          "ingredients"
+        ],
+        "summary": "Resolve Ingredients",
+        "description": "Nombres del modelo → ingredientes del catálogo, sin básicos ni repetidos (CA-09.2–09.4).",
+        "operationId": "resolveIngredients",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ResolveRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResolveResponse"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plan": {
+      "get": {
+        "tags": [
+          "plan"
+        ],
+        "summary": "Get Plan",
+        "description": "Plan de la casa, con `updated_at` (CA-05.1, CA-05.4).",
+        "operationId": "getPlan",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Plan"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "`plan_not_found`: la casa no tiene plan.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "plan"
+        ],
+        "summary": "Create Plan",
+        "description": "Genera y guarda el plan (CA-03, CA-12.2).",
+        "operationId": "createPlan",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlanCreate"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Plan"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "`plan_exists`: ya hay un plan y `replace` es falso (CA-03.6).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "`not_enough_recipes`: cumplen menos de 14 recetas (CA-03.5).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NotEnoughRecipesResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "tags": [
+          "plan"
+        ],
+        "summary": "Update Plan",
+        "description": "Cambia las raciones del plan (CA-06.7).",
+        "operationId": "updatePlan",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlanUpdate"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Plan"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "`plan_not_found`: la casa no tiene plan.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plan/example": {
+      "post": {
+        "tags": [
+          "plan"
+        ],
+        "summary": "Load Example Plan",
+        "description": "Carga `data/meal_plan.json` como plan de la casa (CA-05.2).",
+        "operationId": "loadExamplePlan",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Plan"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plan/meals/{day}/{slot}/candidates": {
+      "get": {
+        "tags": [
+          "plan"
+        ],
+        "summary": "Get Swap Candidates",
+        "description": "Recetas válidas para un hueco (CA-04.3).",
+        "operationId": "getSwapCandidates",
+        "parameters": [
+          {
+            "name": "day",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday",
+                "saturday",
+                "sunday"
+              ],
+              "type": "string",
+              "title": "Day"
+            }
+          },
+          {
+            "name": "slot",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "lunch",
+                "dinner"
+              ],
+              "type": "string",
+              "title": "Slot"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Candidates"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "`plan_not_found`: la casa no tiene plan.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plan/meals/{day}/{slot}/swap": {
+      "post": {
+        "tags": [
+          "plan"
+        ],
+        "summary": "Swap Meal",
+        "description": "Cambia una comida suelta (CA-04, CA-12.2).",
+        "operationId": "swapMeal",
+        "parameters": [
+          {
+            "name": "day",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday",
+                "saturday",
+                "sunday"
+              ],
+              "type": "string",
+              "title": "Day"
+            }
+          },
+          {
+            "name": "slot",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "lunch",
+                "dinner"
+              ],
+              "type": "string",
+              "title": "Slot"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SwapRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Plan"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "`plan_not_found`: la casa no tiene plan.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "`no_candidates`: no quedan recetas válidas sin usar (CA-04.4).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/allergies": {
+      "get": {
+        "tags": [
+          "allergies"
+        ],
+        "summary": "Get Allergies",
+        "description": "Alergias guardadas de la casa, iguales en todos los dispositivos (CA-12.5).",
+        "operationId": "getAllergies",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Allergies"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "allergies"
+        ],
+        "summary": "Put Allergies",
+        "description": "Sustituye las alergias de la casa (CA-12.5). Se aplican a todas las recetas (D6).",
+        "operationId": "putAllergies",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Allergies"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Allergies"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "`ingredient_not_found`: algún id no es un ingrediente del catálogo.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/shopping-list": {
+      "post": {
+        "tags": [
+          "shopping"
+        ],
+        "summary": "Build Shopping List",
+        "description": "Lista del plan de la casa por pasillos, sin lo que hay en la nevera (CA-06, CA-07).",
+        "operationId": "buildShoppingList",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ShoppingListRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ShoppingList"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "`plan_not_found`: la casa no tiene plan.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/matches": {
+      "post": {
+        "tags": [
+          "matches"
+        ],
+        "summary": "Find Matches",
+        "description": "Recetas posibles y «Te falta poco», con lo que falta en cada una (CA-11, CA-12.4).",
+        "operationId": "findMatches",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatchesRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Matches"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Todavía sin implementar (esqueleto de T0).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "tags": [
+          "health"
+        ],
+        "summary": "Get Health",
+        "description": "Estado de la API (CA-08.2).",
+        "operationId": "getHealth",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Health"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Allergies": {
+        "properties": {
+          "ingredient_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Ingredient Ids",
+            "description": "Ids de ingredientes del catálogo, también básicos (CA-12.3)."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ingredient_ids"
+        ],
+        "title": "Allergies",
+        "description": "Alergias de la casa (HU-12). `PUT` sustituye la lista entera: gana el último cambio."
+      },
+      "Candidates": {
+        "properties": {
+          "day": {
+            "type": "string",
+            "enum": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday",
+              "sunday"
+            ],
+            "title": "Day"
+          },
+          "slot": {
+            "type": "string",
+            "enum": [
+              "lunch",
+              "dinner"
+            ],
+            "title": "Slot"
+          },
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Recipes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "day",
+          "slot",
+          "recipes"
+        ],
+        "title": "Candidates"
+      },
+      "ErrorDetail": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "not_implemented",
+              "recipe_not_found",
+              "ingredient_not_found",
+              "plan_not_found",
+              "plan_exists",
+              "no_candidates"
+            ],
+            "title": "Code"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "code"
+        ],
+        "title": "ErrorDetail"
+      },
+      "ErrorResponse": {
+        "properties": {
+          "detail": {
+            "$ref": "#/components/schemas/ErrorDetail"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "detail"
+        ],
+        "title": "ErrorResponse"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Health": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "const": "ok",
+            "title": "Status",
+            "default": "ok"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "Health"
+      },
+      "Ingredient": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "produce",
+              "meat",
+              "fish",
+              "dairy",
+              "bakery",
+              "pantry",
+              "spices"
+            ],
+            "title": "Category"
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "g",
+              "ml",
+              "tbsp",
+              "tsp",
+              "unit"
+            ],
+            "title": "Unit"
+          },
+          "is_basic": {
+            "type": "boolean",
+            "title": "Is Basic"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "category",
+          "unit",
+          "is_basic"
+        ],
+        "title": "Ingredient"
+      },
+      "IngredientList": {
+        "properties": {
+          "ingredients": {
+            "items": {
+              "$ref": "#/components/schemas/Ingredient"
+            },
+            "type": "array",
+            "title": "Ingredients"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ingredients"
+        ],
+        "title": "IngredientList"
+      },
+      "Match": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "missing": {
+            "items": {
+              "$ref": "#/components/schemas/MissingIngredient"
+            },
+            "type": "array",
+            "title": "Missing"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "recipe",
+          "missing"
+        ],
+        "title": "Match"
+      },
+      "Matches": {
+        "properties": {
+          "possible": {
+            "items": {
+              "$ref": "#/components/schemas/Match"
+            },
+            "type": "array",
+            "title": "Possible"
+          },
+          "almost": {
+            "items": {
+              "$ref": "#/components/schemas/Match"
+            },
+            "type": "array",
+            "title": "Almost"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "possible",
+          "almost"
+        ],
+        "title": "Matches"
+      },
+      "MatchesRequest": {
+        "properties": {
+          "fridge": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Fridge"
+          },
+          "tags": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "vegetarian",
+                "vegan",
+                "gluten-free",
+                "lactose-free",
+                "quick",
+                "high-protein",
+                "breakfast",
+                "dessert"
+              ]
+            },
+            "type": "array",
+            "title": "Tags"
+          },
+          "max_minutes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Minutes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "MatchesRequest"
+      },
+      "MissingIngredient": {
+        "properties": {
+          "ingredient_id": {
+            "type": "string",
+            "title": "Ingredient Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ingredient_id",
+          "name"
+        ],
+        "title": "MissingIngredient"
+      },
+      "NotEnoughRecipesDetail": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "const": "not_enough_recipes",
+            "title": "Code",
+            "default": "not_enough_recipes"
+          },
+          "available": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Available"
+          },
+          "needed": {
+            "type": "integer",
+            "title": "Needed",
+            "default": 14
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "available"
+        ],
+        "title": "NotEnoughRecipesDetail"
+      },
+      "NotEnoughRecipesResponse": {
+        "properties": {
+          "detail": {
+            "$ref": "#/components/schemas/NotEnoughRecipesDetail"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "detail"
+        ],
+        "title": "NotEnoughRecipesResponse",
+        "description": "422 de `POST /api/plan` (CA-03.5): cuántas recetas cumplen y cuántas hacen falta."
+      },
+      "Plan": {
+        "properties": {
+          "week_start": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Week Start"
+          },
+          "servings": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Servings"
+          },
+          "prefs": {
+            "$ref": "#/components/schemas/PlanPrefs"
+          },
+          "seed": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seed"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          },
+          "days": {
+            "items": {
+              "$ref": "#/components/schemas/PlanDay"
+            },
+            "type": "array",
+            "maxItems": 7,
+            "minItems": 7,
+            "title": "Days"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "servings",
+          "prefs",
+          "updated_at",
+          "days"
+        ],
+        "title": "Plan"
+      },
+      "PlanCreate": {
+        "properties": {
+          "prefs": {
+            "$ref": "#/components/schemas/PlanPrefs"
+          },
+          "servings": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Servings",
+            "default": 2
+          },
+          "seed": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seed"
+          },
+          "replace": {
+            "type": "boolean",
+            "title": "Replace",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "PlanCreate"
+      },
+      "PlanDay": {
+        "properties": {
+          "day": {
+            "type": "string",
+            "enum": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday",
+              "sunday"
+            ],
+            "title": "Day"
+          },
+          "lunch": {
+            "$ref": "#/components/schemas/PlanMeal"
+          },
+          "dinner": {
+            "$ref": "#/components/schemas/PlanMeal"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "day",
+          "lunch",
+          "dinner"
+        ],
+        "title": "PlanDay"
+      },
+      "PlanMeal": {
+        "properties": {
+          "recipe_id": {
+            "type": "string",
+            "title": "Recipe Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "time_minutes": {
+            "type": "integer",
+            "title": "Time Minutes"
+          },
+          "tags": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "vegetarian",
+                "vegan",
+                "gluten-free",
+                "lactose-free",
+                "quick",
+                "high-protein",
+                "breakfast",
+                "dessert"
+              ]
+            },
+            "type": "array",
+            "title": "Tags"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "recipe_id",
+          "title",
+          "time_minutes",
+          "tags"
+        ],
+        "title": "PlanMeal"
+      },
+      "PlanPrefs": {
+        "properties": {
+          "tags": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "vegetarian",
+                "vegan",
+                "gluten-free",
+                "lactose-free",
+                "quick",
+                "high-protein"
+              ]
+            },
+            "type": "array",
+            "title": "Tags"
+          },
+          "max_minutes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Minutes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "PlanPrefs"
+      },
+      "PlanUpdate": {
+        "properties": {
+          "servings": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Servings"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "servings"
+        ],
+        "title": "PlanUpdate"
+      },
+      "RecipeDetail": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "servings": {
+            "type": "integer",
+            "title": "Servings",
+            "description": "Raciones a las que se han escalado las cantidades."
+          },
+          "recipe_servings": {
+            "type": "integer",
+            "title": "Recipe Servings",
+            "description": "Raciones originales de la receta en `data/`."
+          },
+          "time_minutes": {
+            "type": "integer",
+            "title": "Time Minutes"
+          },
+          "difficulty": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "medium",
+              "hard"
+            ],
+            "title": "Difficulty"
+          },
+          "tags": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "vegetarian",
+                "vegan",
+                "gluten-free",
+                "lactose-free",
+                "quick",
+                "high-protein",
+                "breakfast",
+                "dessert"
+              ]
+            },
+            "type": "array",
+            "title": "Tags"
+          },
+          "ingredients": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeIngredient"
+            },
+            "type": "array",
+            "title": "Ingredients"
+          },
+          "steps": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Steps"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "servings",
+          "recipe_servings",
+          "time_minutes",
+          "difficulty",
+          "tags",
+          "ingredients",
+          "steps"
+        ],
+        "title": "RecipeDetail"
+      },
+      "RecipeIngredient": {
+        "properties": {
+          "ingredient_id": {
+            "type": "string",
+            "title": "Ingredient Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "produce",
+              "meat",
+              "fish",
+              "dairy",
+              "bakery",
+              "pantry",
+              "spices"
+            ],
+            "title": "Category"
+          },
+          "quantity": {
+            "type": "number",
+            "title": "Quantity",
+            "description": "Cantidad escalada a `servings`, sin redondear."
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "g",
+              "ml",
+              "tbsp",
+              "tsp",
+              "unit"
+            ],
+            "title": "Unit"
+          },
+          "is_basic": {
+            "type": "boolean",
+            "title": "Is Basic"
+          },
+          "missing": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Missing",
+            "description": "Si no está en la nevera enviada; `null` si no se envía nevera (CA-11.7)."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ingredient_id",
+          "name",
+          "category",
+          "quantity",
+          "unit",
+          "is_basic"
+        ],
+        "title": "RecipeIngredient"
+      },
+      "RecipeList": {
+        "properties": {
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Recipes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "recipes"
+        ],
+        "title": "RecipeList"
+      },
+      "RecipeSummary": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "servings": {
+            "type": "integer",
+            "title": "Servings"
+          },
+          "time_minutes": {
+            "type": "integer",
+            "title": "Time Minutes"
+          },
+          "difficulty": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "medium",
+              "hard"
+            ],
+            "title": "Difficulty"
+          },
+          "tags": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "vegetarian",
+                "vegan",
+                "gluten-free",
+                "lactose-free",
+                "quick",
+                "high-protein",
+                "breakfast",
+                "dessert"
+              ]
+            },
+            "type": "array",
+            "title": "Tags"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "servings",
+          "time_minutes",
+          "difficulty",
+          "tags"
+        ],
+        "title": "RecipeSummary"
+      },
+      "ResolveRequest": {
+        "properties": {
+          "names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Names"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "names"
+        ],
+        "title": "ResolveRequest"
+      },
+      "ResolveResponse": {
+        "properties": {
+          "ingredients": {
+            "items": {
+              "$ref": "#/components/schemas/Ingredient"
+            },
+            "type": "array",
+            "title": "Ingredients"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ingredients"
+        ],
+        "title": "ResolveResponse",
+        "description": "Ingredientes del catálogo, sin básicos ni repetidos (CA-09.2–09.4)."
+      },
+      "ShoppingGroup": {
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "produce",
+              "meat",
+              "fish",
+              "dairy",
+              "bakery",
+              "pantry",
+              "spices"
+            ],
+            "title": "Category"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name",
+            "description": "`name` de la categoría en `data/`."
+          },
+          "aisle_order": {
+            "type": "integer",
+            "title": "Aisle Order"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ShoppingItem"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "category",
+          "name",
+          "aisle_order",
+          "items"
+        ],
+        "title": "ShoppingGroup"
+      },
+      "ShoppingItem": {
+        "properties": {
+          "ingredient_id": {
+            "type": "string",
+            "title": "Ingredient Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "quantity": {
+            "type": "number",
+            "title": "Quantity",
+            "description": "Total semanal exacto; `unit` ya va redondeado arriba."
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "g",
+              "ml",
+              "tbsp",
+              "tsp",
+              "unit"
+            ],
+            "title": "Unit"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ingredient_id",
+          "name",
+          "quantity",
+          "unit"
+        ],
+        "title": "ShoppingItem"
+      },
+      "ShoppingList": {
+        "properties": {
+          "groups": {
+            "items": {
+              "$ref": "#/components/schemas/ShoppingGroup"
+            },
+            "type": "array",
+            "title": "Groups"
+          },
+          "removed_by_fridge": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Removed By Fridge",
+            "description": "Ingredientes quitados por estar en la nevera (CA-07.3)."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "groups",
+          "removed_by_fridge"
+        ],
+        "title": "ShoppingList"
+      },
+      "ShoppingListRequest": {
+        "properties": {
+          "fridge": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Fridge",
+            "description": "Ids de la nevera confirmada."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "ShoppingListRequest"
+      },
+      "SwapRequest": {
+        "properties": {
+          "recipe_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recipe Id",
+            "description": "Receta elegida de la lista; `null` para una propuesta automática."
+          },
+          "seed": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seed"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "SwapRequest"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

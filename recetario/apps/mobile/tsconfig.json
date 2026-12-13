@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM"],
+    "module": "preserve",
+    "customConditions": ["react-native"],
+    "allowJs": true,
+    "esModuleInterop": true,
+    "types": ["jest", "node"]
+  },
+  "include": ["app", "src", "expo-env.d.ts", ".expo/types/**/*.ts"]
+}
