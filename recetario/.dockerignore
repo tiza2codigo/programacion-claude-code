@@ -1,0 +1,27 @@
+# Contexto de las imágenes que se construyen desde la raíz: la web (apps/web/Dockerfile) y la API
+# publicada (services/api/Dockerfile.render). Solo hace falta el código de los clientes, el de la
+# API y data/. Las imágenes de api y vision del servidor de casa usan su propia carpeta y su propio
+# .dockerignore.
+**/node_modules
+**/dist
+**/coverage
+**/*.tsbuildinfo
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+*.db
+.git
+.github
+.claude
+.realrun
+.env
+.env.*
+services/vision
+services/api/var
+services/api/tests
+docs
+e2e
+scripts
+apps/mobile/*
+!apps/mobile/package.json

@@ -1,0 +1,5 @@
+{
+  "NSCameraUsageDescription": "The app uses the camera to take the photo of the fridge and send it only to the home server.",
+  "NSPhotoLibraryUsageDescription": "The app opens the gallery to choose a photo of the fridge and send it only to the home server.",
+  "NSLocalNetworkUsageDescription": "The app connects to the home server over the local network."
+}

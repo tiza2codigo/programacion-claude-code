@@ -1,0 +1,5 @@
+{
+  "NSCameraUsageDescription": "La app usa la cámara para hacer la foto de la nevera y enviarla solo al servidor de casa.",
+  "NSPhotoLibraryUsageDescription": "La app abre la galería para elegir una foto de la nevera y enviarla solo al servidor de casa.",
+  "NSLocalNetworkUsageDescription": "La app se conecta al servidor de casa por la red local."
+}

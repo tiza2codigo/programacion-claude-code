@@ -1,0 +1,31 @@
+{
+  "name": "@recetario/client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./mocks": "./src/mocks/handlers.ts",
+    "./mocks/fixtures": "./src/mocks/fixtures.ts"
+  },
+  "scripts": {
+    "generate": "openapi-typescript ../../contracts/openapi-api.json -o src/api/schema.ts && openapi-typescript ../../contracts/openapi-vision.json -o src/api/vision-schema.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc --noEmit && vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "msw": "^3.0.10",
+    "openapi-typescript": "^7.13.0",
+    "react": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.7"
+  },
+  "peerDependencies": {
+    "react": "^19.3.1"
+  }
+}

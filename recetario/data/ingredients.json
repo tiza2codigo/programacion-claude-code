@@ -1,0 +1,517 @@
+{
+  "categories": [
+    {
+      "id": "produce",
+      "name": "Frutas y verduras",
+      "aisle_order": 1
+    },
+    {
+      "id": "meat",
+      "name": "Carnicería",
+      "aisle_order": 2
+    },
+    {
+      "id": "fish",
+      "name": "Pescadería",
+      "aisle_order": 3
+    },
+    {
+      "id": "dairy",
+      "name": "Lácteos y huevos",
+      "aisle_order": 4
+    },
+    {
+      "id": "bakery",
+      "name": "Panadería",
+      "aisle_order": 5
+    },
+    {
+      "id": "pantry",
+      "name": "Despensa",
+      "aisle_order": 6
+    },
+    {
+      "id": "spices",
+      "name": "Especias y condimentos",
+      "aisle_order": 7
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "tomato",
+      "name": "tomate",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.18
+    },
+    {
+      "id": "onion",
+      "name": "cebolla",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.4
+    },
+    {
+      "id": "garlic",
+      "name": "ajo",
+      "category": "produce",
+      "unit": "unit",
+      "kcal_per_unit": 4
+    },
+    {
+      "id": "potato",
+      "name": "patata",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.77
+    },
+    {
+      "id": "carrot",
+      "name": "zanahoria",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.41
+    },
+    {
+      "id": "zucchini",
+      "name": "calabacín",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.17
+    },
+    {
+      "id": "eggplant",
+      "name": "berenjena",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.25
+    },
+    {
+      "id": "pepper",
+      "name": "pimiento",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.3
+    },
+    {
+      "id": "mushroom",
+      "name": "champiñón",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.22
+    },
+    {
+      "id": "spinach",
+      "name": "espinaca",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.23
+    },
+    {
+      "id": "broccoli",
+      "name": "brócoli",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.34
+    },
+    {
+      "id": "cauliflower",
+      "name": "coliflor",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.25
+    },
+    {
+      "id": "pumpkin",
+      "name": "calabaza",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.26
+    },
+    {
+      "id": "leek",
+      "name": "puerro",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.61
+    },
+    {
+      "id": "pea",
+      "name": "guisante",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.81
+    },
+    {
+      "id": "lettuce",
+      "name": "lechuga",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.15
+    },
+    {
+      "id": "cucumber",
+      "name": "pepino",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.15
+    },
+    {
+      "id": "avocado",
+      "name": "aguacate",
+      "category": "produce",
+      "unit": "unit",
+      "kcal_per_unit": 240
+    },
+    {
+      "id": "lemon",
+      "name": "limón",
+      "category": "produce",
+      "unit": "unit",
+      "kcal_per_unit": 20
+    },
+    {
+      "id": "orange",
+      "name": "naranja",
+      "category": "produce",
+      "unit": "unit",
+      "kcal_per_unit": 60
+    },
+    {
+      "id": "apple",
+      "name": "manzana",
+      "category": "produce",
+      "unit": "unit",
+      "kcal_per_unit": 95
+    },
+    {
+      "id": "banana",
+      "name": "plátano",
+      "category": "produce",
+      "unit": "unit",
+      "kcal_per_unit": 105
+    },
+    {
+      "id": "pear",
+      "name": "pera",
+      "category": "produce",
+      "unit": "unit",
+      "kcal_per_unit": 100
+    },
+    {
+      "id": "strawberry",
+      "name": "fresa",
+      "category": "produce",
+      "unit": "g",
+      "kcal_per_unit": 0.32
+    },
+    {
+      "id": "peach",
+      "name": "melocotón",
+      "category": "produce",
+      "unit": "unit",
+      "kcal_per_unit": 60
+    },
+    {
+      "id": "chicken",
+      "name": "pollo",
+      "category": "meat",
+      "unit": "g",
+      "kcal_per_unit": 1.65
+    },
+    {
+      "id": "turkey",
+      "name": "pavo",
+      "category": "meat",
+      "unit": "g",
+      "kcal_per_unit": 1.35
+    },
+    {
+      "id": "beef",
+      "name": "ternera",
+      "category": "meat",
+      "unit": "g",
+      "kcal_per_unit": 2.1
+    },
+    {
+      "id": "pork",
+      "name": "cerdo",
+      "category": "meat",
+      "unit": "g",
+      "kcal_per_unit": 2.4
+    },
+    {
+      "id": "ham",
+      "name": "jamón cocido",
+      "category": "meat",
+      "unit": "g",
+      "kcal_per_unit": 1.45
+    },
+    {
+      "id": "salmon",
+      "name": "salmón",
+      "category": "fish",
+      "unit": "g",
+      "kcal_per_unit": 2.08
+    },
+    {
+      "id": "cod",
+      "name": "bacalao",
+      "category": "fish",
+      "unit": "g",
+      "kcal_per_unit": 0.82
+    },
+    {
+      "id": "shrimp",
+      "name": "gamba",
+      "category": "fish",
+      "unit": "g",
+      "kcal_per_unit": 0.99
+    },
+    {
+      "id": "tuna",
+      "name": "atún en conserva",
+      "category": "fish",
+      "unit": "g",
+      "kcal_per_unit": 1.16
+    },
+    {
+      "id": "egg",
+      "name": "huevo",
+      "category": "dairy",
+      "unit": "unit",
+      "kcal_per_unit": 72
+    },
+    {
+      "id": "milk",
+      "name": "leche",
+      "category": "dairy",
+      "unit": "ml",
+      "kcal_per_unit": 0.5
+    },
+    {
+      "id": "butter",
+      "name": "mantequilla",
+      "category": "dairy",
+      "unit": "g",
+      "kcal_per_unit": 7.17
+    },
+    {
+      "id": "cheese",
+      "name": "queso",
+      "category": "dairy",
+      "unit": "g",
+      "kcal_per_unit": 3.5
+    },
+    {
+      "id": "yogurt",
+      "name": "yogur natural",
+      "category": "dairy",
+      "unit": "g",
+      "kcal_per_unit": 0.61
+    },
+    {
+      "id": "cream",
+      "name": "nata para cocinar",
+      "category": "dairy",
+      "unit": "ml",
+      "kcal_per_unit": 2.0
+    },
+    {
+      "id": "bread",
+      "name": "pan",
+      "category": "bakery",
+      "unit": "g",
+      "kcal_per_unit": 2.65
+    },
+    {
+      "id": "tortilla_wrap",
+      "name": "tortilla de trigo",
+      "category": "bakery",
+      "unit": "unit",
+      "kcal_per_unit": 140
+    },
+    {
+      "id": "pasta",
+      "name": "pasta",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 3.5
+    },
+    {
+      "id": "rice",
+      "name": "arroz",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 3.6
+    },
+    {
+      "id": "oats",
+      "name": "copos de avena",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 3.7
+    },
+    {
+      "id": "flour",
+      "name": "harina de trigo",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 3.64
+    },
+    {
+      "id": "sugar",
+      "name": "azúcar",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 3.87
+    },
+    {
+      "id": "cocoa",
+      "name": "cacao en polvo",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 2.28
+    },
+    {
+      "id": "honey",
+      "name": "miel",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 3.04
+    },
+    {
+      "id": "olive_oil",
+      "name": "aceite de oliva",
+      "category": "pantry",
+      "unit": "tbsp",
+      "kcal_per_unit": 119
+    },
+    {
+      "id": "vinegar",
+      "name": "vinagre",
+      "category": "pantry",
+      "unit": "tbsp",
+      "kcal_per_unit": 3
+    },
+    {
+      "id": "soy_sauce",
+      "name": "salsa de soja",
+      "category": "pantry",
+      "unit": "tbsp",
+      "kcal_per_unit": 10
+    },
+    {
+      "id": "tomato_sauce",
+      "name": "tomate frito",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 0.9
+    },
+    {
+      "id": "vegetable_stock",
+      "name": "caldo de verduras",
+      "category": "pantry",
+      "unit": "ml",
+      "kcal_per_unit": 0.05
+    },
+    {
+      "id": "lentil",
+      "name": "lenteja",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 3.52
+    },
+    {
+      "id": "chickpea",
+      "name": "garbanzo",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 3.64
+    },
+    {
+      "id": "white_bean",
+      "name": "alubia blanca",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 3.37
+    },
+    {
+      "id": "tofu",
+      "name": "tofu",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 0.76
+    },
+    {
+      "id": "almond",
+      "name": "almendra",
+      "category": "pantry",
+      "unit": "g",
+      "kcal_per_unit": 5.79
+    },
+    {
+      "id": "baking_powder",
+      "name": "levadura química",
+      "category": "pantry",
+      "unit": "tsp",
+      "kcal_per_unit": 2
+    },
+    {
+      "id": "salt",
+      "name": "sal",
+      "category": "spices",
+      "unit": "tsp",
+      "kcal_per_unit": 0
+    },
+    {
+      "id": "pepper_black",
+      "name": "pimienta negra",
+      "category": "spices",
+      "unit": "tsp",
+      "kcal_per_unit": 5
+    },
+    {
+      "id": "paprika",
+      "name": "pimentón",
+      "category": "spices",
+      "unit": "tsp",
+      "kcal_per_unit": 6
+    },
+    {
+      "id": "cumin",
+      "name": "comino",
+      "category": "spices",
+      "unit": "tsp",
+      "kcal_per_unit": 8
+    },
+    {
+      "id": "oregano",
+      "name": "orégano",
+      "category": "spices",
+      "unit": "tsp",
+      "kcal_per_unit": 3
+    },
+    {
+      "id": "cinnamon",
+      "name": "canela",
+      "category": "spices",
+      "unit": "tsp",
+      "kcal_per_unit": 6
+    },
+    {
+      "id": "parsley",
+      "name": "perejil",
+      "category": "produce",
+      "unit": "tbsp",
+      "kcal_per_unit": 1
+    },
+    {
+      "id": "basil",
+      "name": "albahaca",
+      "category": "produce",
+      "unit": "tbsp",
+      "kcal_per_unit": 1
+    }
+  ]
+}

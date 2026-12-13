@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Base de datos local de la API (se reconstruye desde data/)
+services/api/var/
+*.db
+
+# Entorno
+.env
+.env.*
+!.env.example
+
+# Claude Code
+.claude/worktrees/

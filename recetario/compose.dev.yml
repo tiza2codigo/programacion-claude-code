@@ -1,0 +1,44 @@
+# Desarrollo con recarga en caliente (D18). No se llama compose.override.yml para que
+# `docker compose up` arranque siempre la versión de casa; este fichero se pide a propósito:
+#
+#   docker compose -f docker-compose.yml -f compose.dev.yml up -d --build
+#
+# - api y vision recargan al cambiar services/*/app.
+# - web es el servidor de Vite (con HMR) detrás del mismo proxy, en http://localhost:8080.
+services:
+  api:
+    command:
+      - uvicorn
+      - app.main:app
+      - --host=0.0.0.0
+      - --port=8000
+      - --no-access-log
+      - --reload
+      - --reload-dir=/app/app
+    volumes:
+      - ./services/api/app:/app/app:ro
+
+  vision:
+    command:
+      - uvicorn
+      - app.main:app
+      - --host=0.0.0.0
+      - --port=8001
+      - --no-access-log
+      - --reload
+      - --reload-dir=/app/app
+    volumes:
+      - ./services/vision/app:/app/app:ro
+
+  web:
+    build:
+      target: build
+    image: recetario/web:dev
+    # Vite escribe su caché en node_modules/.vite.
+    read_only: false
+    working_dir: /repo
+    command: ["pnpm", "--filter", "@recetario/web", "exec", "vite", "--host", "0.0.0.0", "--port", "8080"]
+    volumes:
+      - ./apps/web/src:/repo/apps/web/src:ro
+      - ./apps/web/index.html:/repo/apps/web/index.html:ro
+      - ./packages/client/src:/repo/packages/client/src:ro

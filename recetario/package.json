@@ -1,0 +1,14 @@
+{
+  "name": "recetario",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "generate": "pnpm --filter @recetario/client generate"
+  }
+}

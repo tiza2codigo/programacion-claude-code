@@ -3,22 +3,26 @@ name: pages
 # Publica en GitHub Pages el sitio armado en _site/:
 #
 #   _site/              ← web-personal/ (raíz del sitio)
-#   _site/recetario/    ← (futuro) otra app en su subcarpeta
+#   _site/recetario/    ← recetario/apps/web, compilada (versión publicada)
 #
 # En las pull requests solo se construye el sitio (para ver que se arma bien);
 # se publica únicamente con push a main.
 #
-# Requisito único en el repo: Settings → Pages → Source: «GitHub Actions».
+# Requisitos en el repo:
+# - Settings → Pages → Source: «GitHub Actions».
+# - Settings → Secrets and variables → Actions → Variables: RECETARIO_API_URL,
+#   la dirección de la API publicada en Render (https://…onrender.com, sin ruta).
+#   Si no está, el sitio se publica sin /recetario/ y el flujo avisa.
 #
-# ── Cómo añadir otra app en una subcarpeta (p. ej. /recetario/) ─────────────
+# ── Cómo añadir otra app en una subcarpeta (como /recetario/) ───────────────
 # 1. Añade su carpeta a los dos filtros `paths` de abajo (push y pull_request),
 #    p. ej. "recetario/**", para que sus cambios también disparen el flujo.
 # 2. Si la app necesita compilarse, añade sus pasos (setup-node, npm ci,
 #    npm run build…) en el job `build`, antes de «Armar el sitio».
 #    Si es estática, no hace falta nada más.
-# 3. En «Armar el sitio», descomenta/adapta el bloque de recetario: copia su
-#    salida a _site/recetario/. Como se sirve bajo /<repo>/recetario/, usa
-#    rutas relativas o configura su base (en Vite: `base: "./"`).
+# 3. En «Armar el sitio», copia su salida a _site/<subcarpeta>/, como el bloque
+#    de recetario. Como se sirve bajo /<repo>/<subcarpeta>/, usa rutas
+#    relativas o configura su base (en Vite: `base: "./"`).
 # 4. Añade el nombre de la subcarpeta a `reserved` en el paso «Comprobar que
 #    ninguna app pisa a otra»: falla si web-personal/ tiene algo con ese nombre.
 # ─────────────────────────────────────────────────────────────────────────────
@@ -26,9 +30,9 @@ name: pages
 on:
   push:
     branches: [main]
-    paths: ["web-personal/**", ".github/workflows/pages.yml"]
+    paths: ["web-personal/**", "recetario/**", ".github/workflows/pages.yml"]
   pull_request:
-    paths: ["web-personal/**", ".github/workflows/pages.yml"]
+    paths: ["web-personal/**", "recetario/**", ".github/workflows/pages.yml"]
 
 permissions:
   contents: read
@@ -50,7 +54,7 @@ jobs:
         run: |
           # Subcarpetas reservadas para otras apps del sitio.
           # Al añadir una app, añade aquí su nombre (p. ej. "recetario").
-          reserved=()
+          reserved=("recetario")
           for dir in "${reserved[@]}"; do
             if [ -e "web-personal/$dir" ]; then
               echo "::error::web-personal/$dir choca con la app publicada en /$dir/"
@@ -58,24 +62,77 @@ jobs:
             fi
           done
 
+      # ── Recetario: la web, compilada en modo «pages» (recetario/README.md) ──
+      # Rutas relativas (base "./") y rutas de la app con #, sin foto de la nevera,
+      # y hablando con la API publicada en RECETARIO_API_URL.
+      - name: Recetario · ¿hay dirección de la API?
+        id: recetario
+        env:
+          RECETARIO_API_URL: ${{ vars.RECETARIO_API_URL }}
+        run: |
+          if [ -z "$RECETARIO_API_URL" ]; then
+            echo "::warning::Falta la variable RECETARIO_API_URL: el sitio se publica sin /recetario/."
+            echo "build=false" >> "$GITHUB_OUTPUT"
+          elif [[ "$RECETARIO_API_URL" != https://* ]]; then
+            # Una página https no puede llamar a una API http (contenido mixto).
+            echo "::error::RECETARIO_API_URL debe empezar por https://"
+            exit 1
+          else
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: pnpm/action-setup@v4
+        if: steps.recetario.outputs.build == 'true'
+        with:
+          package_json_file: recetario/package.json
+
+      - uses: actions/setup-node@v5
+        if: steps.recetario.outputs.build == 'true'
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: recetario/pnpm-lock.yaml
+
+      - name: Recetario · compilar la web
+        if: steps.recetario.outputs.build == 'true'
+        working-directory: recetario
+        env:
+          VITE_API_URL: ${{ vars.RECETARIO_API_URL }}
+        run: |
+          pnpm install --frozen-lockfile --filter "@recetario/web..."
+          pnpm --filter @recetario/web build:pages
+
       # Cada app se copia a su sitio dentro de _site/. Las notas para agentes
       # (CLAUDE.md) no se publican.
       - name: Armar el sitio
+        env:
+          RECETARIO_BUILT: ${{ steps.recetario.outputs.build }}
         run: |
           mkdir -p _site
 
           # Web personal → raíz del sitio
           cp -R web-personal/. _site/
 
-          # Recetario → /recetario/ (ejemplo para cuando exista)
-          # mkdir -p _site/recetario
-          # cp -R recetario/dist/. _site/recetario/
+          # Recetario → /recetario/
+          if [ "$RECETARIO_BUILT" = true ]; then
+            mkdir -p _site/recetario
+            cp -R recetario/apps/web/dist/. _site/recetario/
+          fi
 
           find _site -name CLAUDE.md -delete
 
       - name: Comprobar el sitio
+        env:
+          RECETARIO_BUILT: ${{ steps.recetario.outputs.build }}
         run: |
           test -f _site/index.html || { echo "::error::Falta _site/index.html"; exit 1; }
+          if [ "$RECETARIO_BUILT" = true ]; then
+            test -f _site/recetario/index.html || { echo "::error::Falta _site/recetario/index.html"; exit 1; }
+            # Con base "./" ningún recurso apunta a la raíz del sitio (la de la web personal).
+            if grep -Eq '(src|href)="/' _site/recetario/index.html; then
+              echo "::error::_site/recetario/index.html usa rutas absolutas"; exit 1
+            fi
+          fi
           echo "Contenido de _site:"
           find _site -type f | sort
 
