@@ -1,0 +1,342 @@
+/* ===== Variables ===== */
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --text: #1a1d24;
+  --muted: #5b6270;
+  --border: #e3e6ec;
+  --accent: #2f4bb5;
+  --accent-hover: #233a8f;
+  --accent-text: #ffffff;
+  --radius: 0.75rem;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 12px rgb(0 0 0 / 0.05);
+  color-scheme: light;
+}
+
+/* Oscuro: por elección guardada (data-theme="dark") o, si no hay elección,
+   por la preferencia del sistema. data-theme="light" fuerza el claro. */
+:root[data-theme="dark"] {
+  --bg: #111318;
+  --surface: #1a1d24;
+  --text: #e8eaef;
+  --muted: #a0a7b4;
+  --border: #2c313b;
+  --accent: #8ea4ff;
+  --accent-hover: #b3c1ff;
+  --accent-text: #111318;
+  --shadow: none;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111318;
+    --surface: #1a1d24;
+    --text: #e8eaef;
+    --muted: #a0a7b4;
+    --border: #2c313b;
+    --accent: #8ea4ff;
+    --accent-hover: #b3c1ff;
+    --accent-text: #111318;
+    --shadow: none;
+    color-scheme: dark;
+  }
+}
+
+/* ===== Base (móvil primero) ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: clamp(1.35rem, 4vw, 1.75rem);
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.container {
+  width: 100%;
+  max-width: 60rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* ===== Cabecera ===== */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-block: 2rem 1.25rem;
+}
+
+.logo {
+  align-self: flex-start;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 4px solid var(--accent);
+  line-height: 1.1;
+}
+
+.intro-title {
+  font-size: clamp(1.4rem, 5vw, 1.9rem);
+  margin: 0;
+}
+
+.intro-subtitle {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+/* ===== Botón de tema ===== */
+.theme-toggle {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.9rem;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.theme-toggle[hidden] {
+  display: none;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.theme-toggle-icon::before {
+  content: "☾";
+}
+
+.theme-toggle[data-next="light"] .theme-toggle-icon::before {
+  content: "☀";
+}
+
+/* ===== Navegación ===== */
+.site-nav {
+  border-top: 1px solid var(--border);
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  list-style: none;
+  margin-block: 0;
+  padding-block: 0.75rem;
+}
+
+.nav-list a {
+  display: inline-block;
+  padding-block: 0.25rem;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-list a:hover {
+  color: var(--accent);
+}
+
+/* ===== Secciones ===== */
+.section {
+  padding-block: 2rem;
+  scroll-margin-top: 1rem;
+}
+
+/* ===== Proyectos ===== */
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.card-title {
+  font-size: 1.1rem;
+}
+
+.card-title a {
+  color: inherit;
+}
+
+.card-text {
+  margin: 0;
+  color: var(--muted);
+}
+
+.card-upcoming {
+  background: transparent;
+  border-style: dashed;
+  box-shadow: none;
+}
+
+.card-upcoming .card-title {
+  color: var(--muted);
+}
+
+/* ===== Aprendiendo ===== */
+.learning-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.learning-list li {
+  position: relative;
+  padding: 0.4rem 0 0.4rem 1.75rem;
+}
+
+.learning-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.75rem;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid var(--accent);
+  border-radius: 0.25rem;
+}
+
+/* ===== Contacto ===== */
+.email {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  background: var(--accent);
+  color: var(--accent-text);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--accent-hover);
+  color: var(--accent-text);
+}
+
+/* ===== Pie ===== */
+.site-footer {
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+  padding-block: 1.5rem;
+}
+
+/* ===== Pantallas anchas ===== */
+@media (min-width: 40rem) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 2.5rem;
+  }
+
+  .logo {
+    font-size: 3rem;
+  }
+
+  .theme-toggle {
+    position: static;
+    margin-left: auto;
+  }
+
+  .project-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}
