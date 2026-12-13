@@ -21,7 +21,17 @@ from . import auth, events
 from .auth import CurrentUser
 from .db import engine, get_session
 from .events import hub
-from .models import STATUSES, Stats, Status, Task, TaskCreate, TaskMove, TaskPage, TaskRead, User
+from .models import (
+    STATUSES,
+    Stats,
+    Status,
+    Task,
+    TaskCreate,
+    TaskMove,
+    TaskPage,
+    TaskRead,
+    User,
+)
 
 SessionDep = Annotated[Session, Depends(get_session)]
 

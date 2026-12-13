@@ -18,12 +18,12 @@ from pathlib import Path
 _tmpdir = tempfile.TemporaryDirectory(prefix="tablero-bench-")
 os.environ["DATABASE_URL"] = f"sqlite:///{Path(_tmpdir.name) / 'bench.db'}"
 
-from fastapi.testclient import TestClient  # noqa: E402
-from sqlalchemy import text  # noqa: E402
+from fastapi.testclient import TestClient
+from sqlalchemy import text
 
-from api import seed  # noqa: E402
-from api.db import engine  # noqa: E402
-from api.main import app  # noqa: E402
+from api import seed
+from api.db import engine
+from api.main import app
 
 COLUMNS = ("todo", "doing", "done")
 
